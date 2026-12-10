@@ -32,13 +32,13 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 2. **[Cadecus.FCStd](Part%201%20Base-12%20Microcosm/Cadecus/Cadecus.FCStd)**
 </details>
 <summary>Hieroglyphica monas: Contents</summary>
-<details>
+    <details>
   
 1. **[Hiemona Coil Measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20measurements%20radius%20plus%20paths.jpg)**
-1. **[Hiemona Coil Paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20paths.jpg)**
-2. **[Hiemona Coil.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.FCStd)**
-3. **[Hiemona Coil.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.jpg)**
-4. **[Hieroglyphica monas.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hieroglyphica%20monas.FCStd)**
+2. **[Hiemona Coil Paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20paths.jpg)**
+3. **[Hiemona Coil.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.FCStd)**
+4. **[Hiemona Coil.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.jpg)**
+5. **[Hieroglyphica monas.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hieroglyphica%20monas.FCStd)**
 </details>
 <summary>Seal of Hermes: Contents</summary>
 <details>
@@ -86,17 +86,13 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 </details>
 </details>
 
-Part 2 WXSS: Description 
-=======================================================================
+Part 2 WXSS: Description =======================================================================
 
 Wu Xing Setun System (WXSS). An exploration that looks at whether the physical size and electrical resistance of atoms can be mapped in a 12-division, and the mapping of the I Ching through form and function to create a new kind of computer hardware based on 5 physical states leveraging the Setun setup.
 
 **[WXSS.pdf](WXSS.pdf)**
 <details>
-<summary>Part 2 WXSS: Contents</summary>
-
-<summary>WXSS: Contents</summary>
-<details> 
+<summary>Part 2 WXSS/WXSS: Contents</summary>
   
 1. **[Elements overvieuw.png](Part%202%20WXSS/WXSS/Elements%20overvieuw.png)**
 2. **[Elements.png](Part%202%20WXSS/WXSS/Elements.png)**
@@ -109,7 +105,6 @@ Wu Xing Setun System (WXSS). An exploration that looks at whether the physical s
 9. **[Wu Xing Leibniz complete.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz%20complete.png)**
 10. **[Wu Xing Leibniz.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz.png)**
 </details>
-</details>
 
 Part 3 APM: Description 
 =======================================================================
@@ -118,10 +113,7 @@ Asteriun Perun Machine (APM). Re-engineering a scientifically flawed 2015 variab
 
 **[APM.pdf](APM.pdf)**
 <details>
-<summary>Part 3 APM: Contents</summary>
-
-<summary>APM: Contents</summary>
-<details> 
+<summary>Part 3 APM/APM: Contents</summary>
 
 1. **[QEG 4FASE CODING.png](Part%203%20APM/APM/QEG%204FASE%20CODING.png)**
 2. **[QEG COMPLETE.FCStd](Part%203%20APM/APM/QEG%20COMPLETE.FCStd)**
@@ -145,7 +137,6 @@ Asteriun Perun Machine (APM). Re-engineering a scientifically flawed 2015 variab
 20. **[QEG STATOR PARTS DRAWING.png](Part%203%20APM/APM/QEG%20STATOR%20PARTS%20DRAWING.png)**
 21. **[QEG STATOR PARTS.FCStd](Part%203%20APM/APM/QEG%20STATOR%20PARTS.FCStd)**
 </details>
-</details>
 
 Part 4 TSF: Description 
 =======================================================================
@@ -154,10 +145,7 @@ Tetravigesimal Soyga Framework (TSF). Mapping the mathematical rhythm of the Col
 
 **[TSF.pdf](TSF.pdf)**
 <details>
-<summary>Part 4 TSF: Contents</summary>
-
-<details>
-<summary>soyga: Contents</summary>
+<summary>Part 4 TSF/soyga: Contents</summary>
   
 1. **[Greek Collatz Soyga Matrix Colloured.jpg](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix%20Colloured.jpg)**
 2. **[Greek Collatz Soyga Matrix colloured.xlsx](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix%20colloured.xlsx)**
@@ -168,7 +156,6 @@ Tetravigesimal Soyga Framework (TSF). Mapping the mathematical rhythm of the Col
 7. **[Greek Soyga Matrix.xlsx](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix.jpg)**
 8. **[Greek Soyga Matrix.xlsx](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix.xlsx)**
 </details>
-</details>
 
 Part 5 RCM: Description 
 =======================================================================
@@ -176,7 +163,7 @@ Revised Christofleau Machine (RCM). Revising a 1927 atmospheric energy patent in
 
 **[RCM.pdf](RCM.pdf)**
 <details>
-  <summary>Part 5 RCM: Contents</summary>
+<summary>Part 5 RCM/Electroculture: Contents</summary>
 
 1. **[Allen component.FCStd](Part%205%20RCM/Electroculture/Allen%20component.FCStd)**
 2. **[Base parts 1.png](Part%205%20RCM/Electroculture/Base%20parts%201.png)**
@@ -189,25 +176,23 @@ Revised Christofleau Machine (RCM). Revising a 1927 atmospheric energy patent in
 9. **[antenna and TEP.FCStd](Part%205%20RCM/Electroculture/antenna%20and%20TEP.FCStd)**
 10. **[antenna spikes.FCStd](Part%205%20RCM/Electroculture/antenna%20spikes.FCStd)**
 11. **[antenna.FCStd](Part%205%20RCM/Electroculture/antenna.FCStd)**
-12. **[base Parts 2.FCStd](Part%205%20RCM/Electroculture/base%20Parts%202.FCStd)**
 13. **[base Parts 3.FCStd](Part%205%20RCM/Electroculture/base%20Parts%203.FCStd)**
 14. **[base Parts Antenna.FCStd](Part%205%20RCM/Electroculture/base%20Parts%20Antenna.FCStd)**
 15. **[base Parts 1.FCStd](Part%205%20RCM/Electroculture/base%20Parts%201.FCStd)**
 16. **[base for antenna.FCStd](Part%205%20RCM/Electroculture/base%20for%20antenna.FCStd)**
 17. **[base front.FCStd](Part%205%20RCM/Electroculture/base%20front.FCStd)**
-19. **[base sides.FCStd](Part%205%20RCM/Electroculture/base%20sides.FCStd)**
-20. **[base.FCStd](Part%205%20RCM/Electroculture/base.FCStd)**
-21. **[bolt 2.FCStd](Part%205%20RCM/Electroculture/bolt%202.FCStd)**
-22. **[bolt backside.FCStd](Part%205%20RCM/Electroculture/bolt%20backside.FCStd)**
-23. **[copper.FCStd](Part%205%20RCM/Electroculture/copper.FCStd)**
-24. **[copper 2.FCStd](Part%205%20RCM/Electroculture/copper%202.FCStd)**
-25. **[pin for rod through base.FCStd](Part%205%20RCM/Electroculture/pin%20for%20rod%20through%20base.FCStd)**
-26. **[solding spots.FCStd](Part%205%20RCM/Electroculture/solding%20spots.FCStd)**
-27. **[steel rod trough base.FCStd](Part%205%20RCM/Electroculture/steel%20rod%20trough%20base.FCStd)**
-28. **[tep part.FCStd](Part%205%20RCM/Electroculture/tep%20part.FCStd)**
-29. **[zink 2.FCStd](Part%205%20RCM/Electroculture/zink%202.FCStd)**
-30. **[zink.FCStd](Part%205%20RCM/Electroculture/zink.FCStd)**
-</details>
+18. **[base sides.FCStd](Part%205%20RCM/Electroculture/base%20sides.FCStd)**
+19. **[base.FCStd](Part%205%20RCM/Electroculture/base.FCStd)**
+20. **[bolt 2.FCStd](Part%205%20RCM/Electroculture/bolt%202.FCStd)**
+21. **[bolt backside.FCStd](Part%205%20RCM/Electroculture/bolt%20backside.FCStd)**
+22. **[copper.FCStd](Part%205%20RCM/Electroculture/copper.FCStd)**
+23. **[copper 2.FCStd](Part%205%20RCM/Electroculture/copper%202.FCStd)**
+24. **[pin for rod through base.FCStd](Part%205%20RCM/Electroculture/pin%20for%20rod%20through%20base.FCStd)**
+25. **[solding spots.FCStd](Part%205%20RCM/Electroculture/solding%20spots.FCStd)**
+26. **[steel rod trough base.FCStd](Part%205%20RCM/Electroculture/steel%20rod%20trough%20base.FCStd)**
+27. **[tep part.FCStd](Part%205%20RCM/Electroculture/tep%20part.FCStd)**
+28. **[zink 2.FCStd](Part%205%20RCM/Electroculture/zink%202.FCStd)**
+29. **[zink.FCStd](Part%205%20RCM/Electroculture/zink.FCStd)**
 </details>
 
 Part 6 VBM: Description 
@@ -233,35 +218,32 @@ Part 7 GDS: Description
 =======================================================================
 Greek Duodecimal System (GDS). From part 1 now as a seperate document. This part further explores base-12 and goes more into dept on both the history and basic arithmetics of duodecimal.
 
+**[GDS.pdf](GDS.pdf)**
 <details>
-  <summary>Part 7 GDS: Contents</summary>
+<summary>Part 7 GDS/GDS: Contents</summary>
 
-1. **[GDS.pdf](GDS.pdf)**
+1. **[Comparison denary duodecimal circle 12.jpg](Part%207%20GDS/GDS/Comparison%20denary%20duodecimal%20circle%2012.jpg)**
 2. **[Comparison denary duodecimal circle 8.jpg](Part%207%20GDS/GDS/Comparison%20denary%20duodecimal%20circle%208.jpg)**
-3. **[Comparison denary duodecimal circle 12.jpg](Part%207%20GDS/GDS/Comparison%20denary%20duodecimal%20circle%2012.jpg)**
-4. **[Comparison denary duodecimal.jpg](Part%207%20GDS/GDS/Comparison%20denary%20duodecimal.jpg)**
-5. **[Denary arethmic.jpg](Part%207%20GDS/GDS/Denary%20arethmic.jpg)**
-6. **[Denary clock.jpg](Part%207%20GDS/GDS/Denary%20clock.jpg)**
-7. **[Duodecimal arethmic.jpg](Part%207%20GDS/GDS/Duodecimal%20arethmic.jpg)**
-8. **[Duodecimal clock.jpg](Part%207%20GDS/GDS/Duodecimal%20clock.jpg)**
-9. **[GDS GMT.jpg](Part%207%20GDS/GDS/GDS%20GMT.jpg)**
-
+3. **[Comparison denary duodecimal.jpg](Part%207%20GDS/GDS/Comparison%20denary%20duodecimal.jpg)**
+4. **[Denary arethmic.jpg](Part%207%20GDS/GDS/Denary%20arethmic.jpg)**
+5. **[Denary clock.jpg](Part%207%20GDS/GDS/Denary%20clock.jpg)**
+6. **[Duodecimal arethmic.jpg](Part%207%20GDS/GDS/Duodecimal%20arethmic.jpg)**
+7. **[Duodecimal clock.jpg](Part%207%20GDS/GDS/Duodecimal%20clock.jpg)**
+8. **[GDS GMT.jpg](Part%207%20GDS/GDS/GDS%20GMT.jpg)**
 </details>
 
 Part 8 DSPH: Description 
 =======================================================================
 Duodecimal Symmetric Phase Domain (DSPH). A theoretical and mathematical framework that models wave mechanics and quantum physics on an expanded chessboard grid.
 
+**[DSPH.pdf](DSPH.pdf)**
 <details>
-  <summary>Appendix: Contents</summary>
+<summary>Part 8 DSPH/Chess: Contents</summary>
 
-1. **[DSPH.pdf](DSPH.pdf)**
-2. **[Chessboard Denary.jpg](Part%208%20DSPH/Chessboard%20Denary.jpg)**
-3. **[Chessboard Duodecimal 15x15.jpg](Part%208%20DSPH/Chessboard%20Duodecimal%2015x15.jpg)**
-4. **[Chessboard Duodecimal.jpg](Part%208%20DSPH/Chessboard%20Duodecimal.jpg)**
-5. **[Chesspieces.jpg](Part%208%20DSPH/Chesspieces.jpg)**
-
-
+1. **[Chessboard Denary.jpg](Part%208%20DSPH/Chess/Chessboard%20Denary.jpg)**
+2. **[Chessboard Duodecimal 15x15.jpg](Part%208%20DSPH/Chess/Chessboard%20Duodecimal%2015x15.jpg)**
+3. **[Chessboard Duodecimal.jpg](Part%208%20DSPH/Chess/Chessboard%20Duodecimal.jpg)**
+4. **[Chesspieces.jpg](Part%208%20DSPH/Chess/Chesspieces.jpg)**
 </details>
 
 Appendix: Description 
@@ -270,7 +252,7 @@ Appendix: Description
 Further documents supporting this repository and it's projects
 
 <details>
-  <summary>Appendix: Contents</summary>
+<summary>Appendix: Contents</summary>
 
 1. **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**
 2. **[The-Book-Of-Signs-Vol-i_text.pdf](The-Book-Of-Signs-Vol-i_text.pdf)**
