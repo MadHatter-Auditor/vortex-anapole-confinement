@@ -44,7 +44,7 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 29. **[Seal of Hermes measurements.jpg](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/Seal%20of%20Hermes%20measurements.jpg)**
 30. **[Seal of Hermes symbol.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/Seal%20of%20hermes%20symbol.FCStd)**
 31. **[Sri Yantra Base Drawing.FCStd](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20Base%20Drawing.FCStd)**
-32. **[Sri yantra Coil.FCStd](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20yantra%20Coil.FCStd)**
+32. **[Sri yantra Coil.FCStd](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20Coil.FCStd)**
 33. **[Sri Yantra measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20measurements%20radius%20plus%20paths.jpg)**
 34. **[Sri Yantra measurements radius.jpg](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20measurements%20radius.jpg)**
 35. **[Trailokya coil.FCStd](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil.FCStd)**
