@@ -78,7 +78,7 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 8. **[Zodiac coil.png](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil.png)**
 9. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
 10. **[Alchemical alpha omega torus.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus.png)**
-<details>
+</details>
 
 1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
 4. **[Denary clock.jpg](Part%201%20Base-12%20Microcosm/Denary%20clock.jpg)**
