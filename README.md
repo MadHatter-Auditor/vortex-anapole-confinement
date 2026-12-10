@@ -16,7 +16,9 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
   
   <summary>Part 1 Base-12 Microcosm: Contents</summary>
     <details>
-      <summary>Cadecus:
+      1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
+      2. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
+      <summary>Cadecus: Contents</summary>
           <details>
             1. **[Bifilar Conical Caduceus Coil.jpg](Part%201%20Base-12%20Microcosm/Cadecus/Bifilar%20Conical%20Caduceus%20Coil.jpg)**
             2. **[Cadecus.FCStd](Part%201%20Base-12%20Microcosm/Cadecus/Cadecus.FCStd)**
