@@ -152,60 +152,62 @@ Part 4 TSF: Description
 
 Tetravigesimal Soyga Framework (TSF). Mapping the mathematical rhythm of the Collatz Conjecture through a modulo-24 Greek Soyga cipher matrix to track expanding algorithmic loops and correlating that to align with esoteric traditions. 
 
+**[TSF.pdf](TSF.pdf)**
 <details>
-  <summary>Part 4 TSF: Contents</summary>
+<summary>Part 4 TSF: Contents</summary>
 
-1. **[TSF.pdf](TSF.pdf)**
-2. **[Greek Collatz Soyga Matrix Colloured.jpg](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix%20Colloured.jpg)**
-3. **[Greek Collatz Soyga Matrix colloured.xlsx](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix%20colloured.xlsx)**
-4. **[Greek Collatz Soyga Matrix.jpg](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix.jpg)**
-5. **[Greek Collatz Soyga Matrix.xlsx](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix.xlsx)**
-6. **[Greek Soyga Matrix Colloured.jpg](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix%20Colloured.jpg)**
-7. **[Greek Soyga Matrix colloured.xlsx](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix%20colloured.xlsx)**
-8. **[Greek Soyga Matrix.xlsx](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix.jpg)**
-9. **[Greek Soyga Matrix.xlsx](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix.xlsx)**
-
-
+<details>
+<summary>soyga: Contents</summary>
+  
+1. **[Greek Collatz Soyga Matrix Colloured.jpg](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix%20Colloured.jpg)**
+2. **[Greek Collatz Soyga Matrix colloured.xlsx](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix%20colloured.xlsx)**
+3. **[Greek Collatz Soyga Matrix.jpg](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix.jpg)**
+4. **[Greek Collatz Soyga Matrix.xlsx](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix.xlsx)**
+5. **[Greek Soyga Matrix Colloured.jpg](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix%20Colloured.jpg)**
+6. **[Greek Soyga Matrix colloured.xlsx](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix%20colloured.xlsx)**
+7. **[Greek Soyga Matrix.xlsx](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix.jpg)**
+8. **[Greek Soyga Matrix.xlsx](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix.xlsx)**
+</details>
 </details>
 
 Part 5 RCM: Description 
 =======================================================================
 Revised Christofleau Machine (RCM). Revising a 1927 atmospheric energy patent into an open-source empirical testing platform, utilizing the Seebeck effect and galvanic cell coupling to deliver life-stimulating micro-currents to soil ecosystems.
 
+**[RCM.pdf](RCM.pdf)**
 <details>
   <summary>Part 5 RCM: Contents</summary>
 
-1. **[RCM.pdf](RCM.pdf)**
-2. **[Allen component.FCStd](Part%205%20RCM/Electroculture/Allen%20component.FCStd)**
-3. **[Base parts 1.png](Part%205%20RCM/Electroculture/Base%20parts%201.png)**
-4. **[Base parts 2.png](Part%205%20RCM/Electroculture/Base%20parts%202.png)**
-5. **[Base parts 3.png](Part%205%20RCM/Electroculture/Base%20parts%203.png)**
-6. **[Base parts and Galvanic Cell.FCStd](Base%20parts%20and%20Galvanic%20Cell.FCStd)**
-7. **[Complete RCM.png](Complete%20RCM.png)**
-8. **[Complete.FCStd](Complete.SLDASM)**
-9. **[Galvanic Cell.FCStd](Galvanic%20Cell.SLDASM)**
-10. **[antenna and TEP.FCStd](Part%205%20RCM/Electroculture/antenna%20and%20TEP.FCStd)**
-11. **[antenna spikes.FCStd](Part%205%20RCM/Electroculture/antenna%20spikes.FCStd)**
-12. **[antenna.FCStd](Part%205%20RCM/Electroculture/antenna.FCStd)**
-13. **[base Parts 2.FCStd](Part%205%20RCM/Electroculture/base%20Parts%202.FCStd)**
-14. **[base Parts 3.FCStd](Part%205%20RCM/Electroculture/base%20Parts%203.FCStd)**
-15. **[base Parts Antenna.FCStd](Part%205%20RCM/Electroculture/base%20Parts%20Antenna.FCStd)**
-16. **[base Parts 1.FCStd](Part%205%20RCM/Electroculture/base%20Parts%201.FCStd)**
-18. **[base for antenna.FCStd](Part%205%20RCM/Electroculture/base%20for%20antenna.FCStd)**
-19. **[base front.FCStd](Part%205%20RCM/Electroculture/base%20front.FCStd)**
-20. **[base sides.FCStd](Part%205%20RCM/Electroculture/base%20sides.FCStd)**
-21. **[base.FCStd](Part%205%20RCM/Electroculture/base.FCStd)**
-22. **[bolt 2.FCStd](Part%205%20RCM/Electroculture/bolt%202.FCStd)**
-23. **[bolt backside.FCStd](Part%205%20RCM/Electroculture/bolt%20backside.FCStd)**
-24. **[copper.FCStd](Part%205%20RCM/Electroculture/copper.FCStd)**
-25. **[copper 2.FCStd](Part%205%20RCM/Electroculture/copper%202.FCStd)**
-26. **[pin for rod through base.FCStd](Part%205%20RCM/Electroculture/pin%20for%20rod%20through%20base.FCStd)**
-27. **[solding spots.FCStd](Part%205%20RCM/Electroculture/solding%20spots.FCStd)**
-28. **[steel rod trough base.FCStd](Part%205%20RCM/Electroculture/steel%20rod%20trough%20base.FCStd)**
-29. **[tep part.FCStd](Part%205%20RCM/Electroculture/tep%20part.FCStd)**
+1. **[Allen component.FCStd](Part%205%20RCM/Electroculture/Allen%20component.FCStd)**
+2. **[Base parts 1.png](Part%205%20RCM/Electroculture/Base%20parts%201.png)**
+3. **[Base parts 2.png](Part%205%20RCM/Electroculture/Base%20parts%202.png)**
+4. **[Base parts 3.png](Part%205%20RCM/Electroculture/Base%20parts%203.png)**
+5. **[Base parts and Galvanic Cell.FCStd](Base%20parts%20and%20Galvanic%20Cell.FCStd)**
+6. **[Complete RCM.png](Complete%20RCM.png)**
+7. **[Complete.FCStd](Complete.SLDASM)**
+8. **[Galvanic Cell.FCStd](Galvanic%20Cell.SLDASM)**
+9. **[antenna and TEP.FCStd](Part%205%20RCM/Electroculture/antenna%20and%20TEP.FCStd)**
+10. **[antenna spikes.FCStd](Part%205%20RCM/Electroculture/antenna%20spikes.FCStd)**
+11. **[antenna.FCStd](Part%205%20RCM/Electroculture/antenna.FCStd)**
+12. **[base Parts 2.FCStd](Part%205%20RCM/Electroculture/base%20Parts%202.FCStd)**
+13. **[base Parts 3.FCStd](Part%205%20RCM/Electroculture/base%20Parts%203.FCStd)**
+14. **[base Parts Antenna.FCStd](Part%205%20RCM/Electroculture/base%20Parts%20Antenna.FCStd)**
+15. **[base Parts 1.FCStd](Part%205%20RCM/Electroculture/base%20Parts%201.FCStd)**
+16. **[base for antenna.FCStd](Part%205%20RCM/Electroculture/base%20for%20antenna.FCStd)**
+17. **[base front.FCStd](Part%205%20RCM/Electroculture/base%20front.FCStd)**
+19. **[base sides.FCStd](Part%205%20RCM/Electroculture/base%20sides.FCStd)**
+20. **[base.FCStd](Part%205%20RCM/Electroculture/base.FCStd)**
+21. **[bolt 2.FCStd](Part%205%20RCM/Electroculture/bolt%202.FCStd)**
+22. **[bolt backside.FCStd](Part%205%20RCM/Electroculture/bolt%20backside.FCStd)**
+23. **[copper.FCStd](Part%205%20RCM/Electroculture/copper.FCStd)**
+24. **[copper 2.FCStd](Part%205%20RCM/Electroculture/copper%202.FCStd)**
+25. **[pin for rod through base.FCStd](Part%205%20RCM/Electroculture/pin%20for%20rod%20through%20base.FCStd)**
+26. **[solding spots.FCStd](Part%205%20RCM/Electroculture/solding%20spots.FCStd)**
+27. **[steel rod trough base.FCStd](Part%205%20RCM/Electroculture/steel%20rod%20trough%20base.FCStd)**
+28. **[tep part.FCStd](Part%205%20RCM/Electroculture/tep%20part.FCStd)**
+29. **[zink 2.FCStd](Part%205%20RCM/Electroculture/zink%202.FCStd)**
 30. **[zink.FCStd](Part%205%20RCM/Electroculture/zink.FCStd)**
-31. **[zink 2.FCStd](Part%205%20RCM/Electroculture/zink%202.FCStd)**
-
+</details>
 </details>
 
 Part 6 VBM: Description 
