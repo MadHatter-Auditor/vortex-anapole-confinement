@@ -28,7 +28,7 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
             3. **[Hiemona Coil.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.jpg)**
             4. **[Hieroglyphica monas.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hieroglyphica%20monas.FCStd)**
           </details>
-
+</details>
             
 1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
 2. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
