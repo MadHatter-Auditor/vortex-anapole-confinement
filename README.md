@@ -13,25 +13,25 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 
 **[Base-12 Microcosm.pdf](Base-12%20Microcosm.pdf)**
 <details>
-  
-  <summary>Part 1 Base-12 Microcosm: Contents</summary>
-    <details>
+<summary>Part 1 Base-12 Microcosm: Contents</summary>
 1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
 2. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
-      <summary>Cadecus: Contents</summary>
-          <details>
+
+<summary>Cadecus: Contents</summary>
+<details>
 1. **[Bifilar Conical Caduceus Coil.jpg](Part%201%20Base-12%20Microcosm/Cadecus/Bifilar%20Conical%20Caduceus%20Coil.jpg)**
 2. **[Cadecus.FCStd](Part%201%20Base-12%20Microcosm/Cadecus/Cadecus.FCStd)**
-          </details>
-     <summary>Hieroglyphica monas: Contents</summary>
-          <details>
+</details>
+
+<summary>Hieroglyphica monas: Contents</summary>
+<details>
 1. **[Hiemona Coil Measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20measurements%20radius%20plus%20paths.jpg)**
 1. **[Hiemona Coil Paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20paths.jpg)**
 2. **[Hiemona Coil.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.FCStd)**
 3. **[Hiemona Coil.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.jpg)**
 4. **[Hieroglyphica monas.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hieroglyphica%20monas.FCStd)**
-          </details>
 </details>
+
             
 1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
 2. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
