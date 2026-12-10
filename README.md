@@ -14,43 +14,44 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 <details>
   <summary>Part 1 Base-12 Microcosm: Contents</summary>
 
-1. **[Akhenaten grid.png](Akhenaten%20grid.png)**
-2. **[Alchemical alpha omega torus basis.png](Alchemical%20alpha%20omega%20torus%20basis.png)**
-3. **[Alchemical alpha omega torus.png](Alchemical%20alpha%20omega%20torus.png)**
-4. **[Denary clock.jpg](Denary%20clock.jpg)**
-6. **[Duodecimal clock.jpg](Duodecimal%20clock.jpg)**
+1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
+2. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/Alchemical%20alpha%20omega%20torus%20basis.png)**
+3. **[Alchemical alpha omega torus.png](Part%201%20Base-12%20Microcosm/VBM/Alchemical%20alpha%20omega%20torus.png)**
+4. **[Denary clock.jpg](Part%201%20Base-12%20Microcosm/Denary%20clock.jpg)**
+6. **[Duodecimal clock.jpg](Part%201%20Base-12%20Microcosm/Duodecimal%20clock.jpg)**
 7. **[Base-12 Microcosm.pdf](Base-12%20Microcosm.pdf)**
-8. **[Bifilar Conical Caduceus Coil.jpg](Bifilar%20Conical%20Caduceus%20Coil.jpg)**
-9. **[Cadecus.SLDPRT](Cadecus.SLDPRT)**
-10. **[Chessboard Denary.jpg](Chessboard%20Denary.jpg)**
-11. **[Chessboard Duodecimal.jpg](Chessboard%20Duodecimal.jpg)**
-12. **[Chesspieces.jpg](Chesspieces.jpg)**
-13. **[Dodecagram.png](Dodecagram.png)**
-14. **[Handmap.jpg](Handmap.jpg)**
-15. **[Hiemona Coil Measurements radius plus paths.jpg](Hiemona%20Coil%20Measurements%20radius%20plus%20paths.jpg)**
-16. **[Hiemona Coil Paths.jpg](Hiemona%20Coil%20Paths.jpg)**
-17. **[Hiemona Coil.SLDPRT](Hiemona%20Coil.SLDPRT)**
-18. **[Hiemona Coil.jpg](Hiemona%20Coil.jpg)**
-19. **[Hieroglyphica monas.SLDPRT](Hieroglyphica%20monas.SLDPRT)**
-20. **[Module-12 Assembly.SLDASM](Module-12%20Assembly.SLDASM)**
-21. **[Module-12 Assembly.png](Module-12%20Assembly.png)**
-22. **[Module-12 Coil main.SLDPRT](Module-12%20Coil%20main.SLDPRT)**
-23. **[Module-12 Coil sub.SLDPRT](Module-12%20Coil%20sub.SLDPRT)**
-24. **[SOH Antenna fractals.SLDPRT](SOH%20Antenna%20fractals.SLDPRT)**
-25. **[SOH Antenna p2 base.SLDPRT](SOH%20Antenna%20p2%20base.SLDPRT)**
-26. **[SOH Tower.png](SOH%20Tower.png)**
-27. **[SOH fractals collours.png](SOH%20fractals%20collours.png)**
-28. **[Seal of Hermes measurements.jpg](Seal%20of%20Hermes%20measurements.jpg)**
-29. **[Seal of Hermes symbol.SLDPRT](Seal%20of%20Hermes%20symbol.SLDPRT)**
-30. **[Sri Yantra Base Drawing.SLDDRW](Sri%20Yantra%20Base%20Drawing.SLDDRW)**
-31. **[Sri yantra Coil half.SLDPRT](Sri%20yantra%20Coil%20half.SLDPRT)**
-32. **[Sri yantra Coil.SLDPRT](Sri%20yantra%20Coil.SLDPRT)**
-33. **[Sri Yantra measurements radius plus paths.jpg](Sri%20Yantra%20measurements%20radius%20plus%20paths.jpg)**
-34. **[Sri Yantra measurements radius.jpg](Sri%20Yantra%20measurements%20radius.jpg)**
-35. **[Trailokya coil.SLDART](Trailokya%20coil.SLDPRT)**
-36. **[Trailokya coil.png](Trailokya%20coil.png)**
-37. **[Zodiac coil.png](Zodiac%20coil.png)**
-38. **[graph Nordic runes on zodiac.png](graph%20Nordic%20runes%20on%20zodiac.png)**
+8. **[Bifilar Conical Caduceus Coil.jpg](Part%201%20Base-12%20Microcosm/Cadecus/Bifilar%20Conical%20Caduceus%20Coil.jpg)**
+9. **[Cadecus.FCStd](Part%201%20Base-12%20Microcosm/Cadecus/Cadecus.FCStd)**
+10. **[Chessboard Denary.jpg](Part%201%20Base-12%20Microcosm/Chessboard%20Denary.jpg)**
+11. **[Chessboard Duodecimal.jpg](Part%201%20Base-12%20Microcosm/Chessboard%20Duodecimal.jpg)**
+12. **[Chesspieces.jpg](Part%201%20Base-12%20Microcosm/Chesspieces.jpg)**
+13. **[Dodecagram.png](Part%201%20Base-12%20Microcosm/Dodecagram.png)**
+14. **[Handmap.jpg](Part%201%20Base-12%20Microcosm/Handmap.jpg)**
+15. **[Hiemona Coil Measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20Measurements%20radius%20plus%20paths.jpg)**
+16. **[Hiemona Coil Paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20Paths.jpg)**
+17. **[Hiemona Coil.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.FCStd)**
+18. **[Hiemona Coil.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.jpg)**
+19. **[Hieroglyphica monas.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hieroglyphica%20monas.FCStd)**
+20. **[Zodiac coil inner ring.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20inner%20ring.FCStd)**
+21. **[Zodiac coil outer ring.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20outer%20ring.FCStd)**
+22. **[Zodiac coil complete.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20complete.FCStd)**
+23. **[Zodiac coil.png](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil.png)**
+24. **[SOH Antenna p1 fractals.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Antenna%20p1%20fractals.FCStd)**
+25. **[SOH Antenna p2 base.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Antenna%20p2%20base.FCStd)**
+26. **[SOH Antenna complete.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Antenna%20complete.FCStd)**
+27. **[SOH Tower.png](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Tower.png)**
+28. **[SOH fractals collours.png](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20fractals%20collours.png)**
+29. **[Seal of Hermes measurements.jpg](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/Seal%20of%20Hermes%20measurements.jpg)**
+30. **[Seal of Hermes symbol.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/Seal%20of%20Hermes%20symbol.FCStd)**
+31. **[Sri Yantra Base Drawing.FCStd](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20Base%20Drawing.SLDDRW)**
+32. **[Sri yantra Coil.FCStd](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20yantra%20Coil.SLDPRT)**
+33. **[Sri Yantra measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20measurements%20radius%20plus%20paths.jpg)**
+34. **[Sri Yantra measurements radius.jpg](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20measurements%20radius.jpg)**
+35. **[Trailokya coil.SLDART](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil.SLDPRT)**
+36. **[Trailokya coil.png](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil.png)**
+37. **[Trailokya coil paths.png](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil%20paths.png)**
+38. **[wave Nordic runes on zodiac.png](Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20zodiac.png)**
+39. **[Nordic runes.png](Part%201%20Base-12%20Microcosm/Nordic%20runes.png)**
 
 
 </details>
@@ -64,16 +65,16 @@ Wu Xing Setun System (WXSS). An exploration that looks at whether the physical s
   <summary>Part 2 WXSS: Contents</summary>
 
 1. **[WXSS.pdf](WXSS.pdf)**
-2. **[Elements.png](Elements%20.png)**
-3. **[Elements overvieuw.png](Elements%20overvieuw.png)**
-4. **[Resistance 15 C.png](Resistance%2015%20C.png)**
-5. **[Resistance -129.15 C.png](Resistance%20-129.15%20C.png)**
+2. **[Elements.png](Part%202%20WXSS/WXSS/Elements%20.png)**
+3. **[Elements overvieuw.png](Part%202%20WXSS/WXSS/Elements%20overvieuw.png)**
+4. **[Resistance 15 C.png](Part%202%20WXSS/WXSS/Resistance%2015%20C.png)**
+5. **[Resistance -129.15 C.png](Part%202%20WXSS/WXSS/Resistance%20-129.15%20C.png)**
 6. **[Wu Xing Leibniz YingYang Tetragrams.png](Wu%20Xing%20Leibniz%20YingYang%20Tetragrams.png)**
-7. **[Wu Xing Leibniz Octet.png](Wu%20Xing%20Leibniz%20Octet.png)**
-8. **[Wu Xing Leibniz Final layer.png](Wu%20Xing%20Leibniz%20Final%20layer.png)**
-9. **[Wu Xing Leibniz Complete.png](Wu%20Xing%20Leibniz%20Complete.png)**
-10. **[Wu Xing Leibniz.png](Wu%20Xing%20Leibniz.png)**
-11. **[Setun Setup Wu Xing.png](Setun%20Setup%20Wu%20Xing.png)**
+7. **[Wu Xing Leibniz Octet.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz%20Octet.png)**
+8. **[Wu Xing Leibniz Final layer.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz%20Final%20layer.png)**
+9. **[Wu Xing Leibniz Complete.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz%20Complete.png)**
+10. **[Wu Xing Leibniz.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz.png)**
+11. **[Setun Setup Wu Xing.png](Part%202%20WXSS/WXSS/Setun%20Setup%20Wu%20Xing.png)**
 12. **[Wu Xing.pdf](Wu%20Xing.pdf)**
 
 </details>
@@ -87,28 +88,27 @@ Asteriun Perun Machine (APM). Re-engineering a scientifically flawed 2015 variab
   <summary>Part 3 APM: Contents</summary>
 
 1. **[APM.pdf](APM.pdf)**
-2. **[QEG 4FASE CODING.png](QEG%204FASE%20CODING.png)**
-3. **[QEC P1 MICA PLATE.SLDPRT](QEC%20P1%20MICA%20PLATE.SLDPRT)**
-4. **[QEG P1 PIN IN ROTOR.SLDPRT](QEG%20P1%20PIN%20IN%20ROTOR.SLDPRT)**
-5. **[QEG P1 PIN IN STATOR.SLDPRT](QEG%20P1%20PIN%20IN%20STATOR.SLDPRT)**
-6. **[QEG P1 PVC PART.SLDPRT](QEG%20P1%20PVC%20PART.SLDPRT)**
-7. **[QEG P1 ROTOR END.SLDPRT](QEG%20P1%20ROTOR%20END.SLDPRT)**
-8. **[QEG P1 ROTOR.SLDPRT](QEG%20P1%20ROTOR.SLDPRT)**
-9. **[QEG P1 STATOR & ROTOR.SLDASM](QEG%20P1%20STATOR%20%26%20ROTOR.SLDASM)**
-10. **[QEG P1 STATOR.SLDPRT](QEG%20P1%20STATOR.SLDPRT)**
-11. **[QEG P2 BACKPLATE.SLDPRT](QEG%20P2%20BACKPLATE.SLDPRT)**
-12. **[QEG P2 BOLT.SLDPRT](QEG%20P2%20BOLT.SLDPRT)**
-13. **[QEG P2 BOTTOMPLATE.SLDPRT](QEG%20P2%20BOTTOMPLATE.SLDPRT)**
-14. **[QEG P2 FRONTPLATE.SLDPRT](QEG%20P2%20FRONTPLATE.SLDPRT)**
-15. **[QEG P2 ROTOR PIN P1.SLDPRT](QEG%20P2%20ROTOR%20PIN%20P1.SLDPRT)**
-16. **[QEG P2 ROTOR PIN P2.SLDPRT](QEG%20P2%20ROTOR%20PIN%20P2.SLDPRT)**
-17. **[QEG ROTOR PARTS ASSEMBLY 1.png](QEG%20ROTOR%20PARTS%20ASSEMBLY%201.png)**
-18. **[QEG ROTOR PARTS ASSEMBLY 2.png](QEG%20ROTOR%20PARTS%20ASSEMBLY%202.png)**
-19. **[QEG ROTOR PARTS DRAWING.SLDPRT](QEG%20ROTOR%20PARTS%20DRAWING.SLDPRT)**
-20. **[QEG ROTOR PARTS DRAWING.png](QEG%20ROTOR%20PARTS%20DRAWING.png)**
-21. **[QEG ROTOR PARTS REWORKED.SLDASM](QEG%20ROTOR%20PARTS%20REWORKED.SLDASM)**
-22. **[QEG STATOR PARTS DRAWING.png](QEG%20STATOR%20PARTS%20DRAWING.png)**
-23. **[QEG STATOR PARTS REWORKED.SLDASM](QEG%20STATOR%20PARTS%20REWORKED.SLDASM)**
+2. **[QEG 4FASE CODING.png](Part%203%20APM/APM/QEG%204FASE%20CODING.png)**
+3. **[QEC P1 MICA PLATE.FCStd](Part%203%20APM/APM/QEC%20P1%20MICA%20PLATE.FCStd)**
+4. **[QEG P1 PIN IN ROTOR.FCStd](Part%203%20APM/APM/QEG%20P1%20PIN%20IN%20ROTOR.FCStd)**
+5. **[QEG P1 PIN IN STATOR.FCStd](Part%203%20APM/APM/QEG%20P1%20PIN%20IN%20STATOR.FCStd)**
+6. **[QEG P1 PVC PART.FCStd](Part%203%20APM/APM/QEG%20P1%20PVC%20PART.FCStd)**
+7. **[QEG P1 ROTOR END.FCStd](Part%203%20APM/APM/QEG%20P1%20ROTOR%20END.FCStd)**
+8. **[QEG P1 ROTOR.FCStd](Part%203%20APM/APM/QEG%20P1%20ROTOR.FCStd)**
+9. **[QEG P1 STATOR.FCStd](Part%203%20APM/APM/QEG%20P1%20STATOR.FCStd)**
+10. **[QEG P2 BACKPLATE.FCStd](Part%203%20APM/APM/QEG%20P2%20BACKPLATE.FCStd)**
+11. **[QEG P2 BOLT.FCStd](Part%203%20APM/APM/QEG%20P2%20BOLT.FCStd)**
+12. **[QEG P2 BOTTOMPLATE.FCStd](Part%203%20APM/APM/QEG%20P2%20BOTTOMPLATE.FCStd)**
+13. **[QEG P2 FRONTPLATE.FCStd](Part%203%20APM/APM/QEG%20P2%20FRONTPLATE.FCStd)**
+14. **[QEG P2 ROTOR PIN P1.FCStd](Part%203%20APM/APM/QEG%20P2%20ROTOR%20PIN%20P1.FCStd)**
+15. **[QEG P2 ROTOR PIN P2.FCStd](Part%203%20APM/APM/QEG%20P2%20ROTOR%20PIN%20P2.FCStd)**
+16. **[QEG ROTOR PARTS ASSEMBLY 1.png](Part%203%20APM/APM/QEG%20ROTOR%20PARTS%20ASSEMBLY%201.png)**
+17. **[QEG ROTOR PARTS ASSEMBLY 2.png](Part%203%20APM/APM/QEG%20ROTOR%20PARTS%20ASSEMBLY%202.png)**
+18. **[QEG ROTOR PARTS DRAWING.FCStd](Part%203%20APM/APM/QEG%20ROTOR%20PARTS%20DRAWING.FCStd)**
+19. **[QEG ROTOR PARTS DRAWING.png](Part%203%20APM/APM/QEG%20ROTOR%20PARTS%20DRAWING.png)**
+20. **[QEG ROTOR PARTS.FCStd](Part%203%20APM/APM/QEG%20ROTOR%20PARTS.FCStd)**
+21. **[QEG STATOR PARTS DRAWING.png](Part%203%20APM/APM/QEG%20STATOR%20PARTS%20DRAWING.png)**
+22. **[QEG STATOR PARTS.FCStd](Part%203%20APM/APM/QEG%20STATOR%20PARTS.FCStd)**
 
 </details>
 
@@ -121,11 +121,11 @@ Tetravigesimal Soyga Framework (TSF). Mapping the mathematical rhythm of the Col
   <summary>Part 4 TSF: Contents</summary>
 
 1. **[TSF.pdf](TSF.pdf)**
-2. **[Greek Collatz Soyga Matrix colloured.xlsx](Greek%20Collatz%20Soyga%20Matrix%20colloured.xlsx)**
-3. **[Greek Collatz Soyga Matrix.xlsx](Greek%20Collatz%20Soyga%20Matrix.xlsx)**
-4. **[Greek Soyga Matrix colloured.xlsx](Greek%20Soyga%20Matrix%20colloured.xlsx)**
-5. **[Greek Soyga Matrix.xlsx](Greek%20Soyga%20Matrix.xlsx)**
-6. **[Greek Collatz Soyga Matrix Blocks.xlsx](Greek%20Collatz%20Soyga%20Matrix%20Blocks.xlsx)**
+2. **[Greek Collatz Soyga Matrix colloured.xlsx](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix%20colloured.xlsx)**
+3. **[Greek Collatz Soyga Matrix.xlsx](Part%204%20TSFGreek%20Collatz%20Soyga%20Matrix.xlsx)**
+4. **[Greek Soyga Matrix colloured.xlsx](Part%204%20TSFGreek%20Soyga%20Matrix%20colloured.xlsx)**
+5. **[Greek Soyga Matrix.xlsx](Part%204%20TSFGreek%20Soyga%20Matrix.xlsx)**
+6. **[Greek Collatz Soyga Matrix Blocks.xlsx](Part%204%20TSFGreek%20Collatz%20Soyga%20Matrix%20Blocks.xlsx)**
 
 
 </details>
@@ -138,36 +138,35 @@ Revised Christofleau Machine (RCM). Revising a 1927 atmospheric energy patent in
   <summary>Part 5 RCM: Contents</summary>
 
 1. **[RCM.pdf](RCM.pdf)**
-2. **[Allen component.SLDPRT](Allen%20component.SLDPRT)**
-3. **[Base parts 1.png](Base%20parts%201.png)**
-4. **[Base parts 2.png](Base%20parts%202.png)**
-5. **[Base parts 3.png](Base%20parts%203.png)**
-6. **[Base parts and Galvanic Cell.SLDASM](Base%20parts%20and%20Galvanic%20Cell.SLDASM)**
+2. **[Allen component.FCStd](Part%205%20RCM/Electroculture/Allen%20component.FCStd)**
+3. **[Base parts 1.png](Part%205%20RCM/Electroculture/Base%20parts%201.png)**
+4. **[Base parts 2.png](Part%205%20RCM/Electroculture/Base%20parts%202.png)**
+5. **[Base parts 3.png](Part%205%20RCM/Electroculture/Base%20parts%203.png)**
+6. **[Base parts and Galvanic Cell.FCStd](Base%20parts%20and%20Galvanic%20Cell.FCStd)**
 7. **[Complete RCM.png](Complete%20RCM.png)**
-8. **[Complete.SLDASM](Complete.SLDASM)**
-9. **[Galvanic Cell.SLDASM](Galvanic%20Cell.SLDASM)**
-10. **[antenna and TEP.SLDASM](antenna%20and%20TEP.SLDASM)**
-11. **[antenna spikes.SLDPRT](antenna%20spikes.SLDPRT)**
-12. **[antenna.SLDPRT](antenna.SLDPRT)**
-13. **[base Parts 2.SLDASM](base%20Parts%202.SLDASM)**
-14. **[base Parts 3.SLDASM](base%20Parts%203.SLDASM)**
-15. **[base Parts Antenna.SLDASM](base%20Parts%20Antenna.SLDASM)**
-16. **[base Parts P1.SLDDRW](base%20Parts%20P1.SLDDRW)**
-17. **[base Parts.SLDASM](base%20Parts.SLDASM)**
-18. **[base for antenna.SLDPRT](base%20for%20antenna.SLDPRT)**
-19. **[base front.SLDPRT](base%20front.SLDPRT)**
-20. **[base sides.SLDPRT](base%20sides.SLDPRT)**
-21. **[base.SLDPRT](base.SLDPRT)**
-22. **[bolt 2.SLDPRT](bolt%202.SLDPRT)**
-23. **[bolt backside.SLDPRT](bolt%20backside.SLDPRT)**
-24. **[copper.SLDPRT](copper.SLDPRT)**
-25. **[copper 2.SLDPRT](copper%202.SLDPRT)**
-26. **[pin for rod through base.SLDPRT](pin%20for%20rod%20through%20base.SLDPRT)**
-27. **[solding spots.SLDPRT](solding%20spots.SLDPRT)**
-28. **[steel rod trough base.SLDPRT](steel%20rod%20trough%20base.SLDPRT)**
-29. **[tep part.SLDASM](tep%20part.SLDASM)**
-30. **[zink.SLDPRT](zink.SLDPRT)**
-31. **[zink 2.SLDPRT](zink%202.SLDPRT)**
+8. **[Complete.FCStd](Complete.SLDASM)**
+9. **[Galvanic Cell.FCStd](Galvanic%20Cell.SLDASM)**
+10. **[antenna and TEP.FCStd](Part%205%20RCM/Electroculture/antenna%20and%20TEP.FCStd)**
+11. **[antenna spikes.FCStd](Part%205%20RCM/Electroculture/antenna%20spikes.FCStd)**
+12. **[antenna.FCStd](Part%205%20RCM/Electroculture/antenna.FCStd)**
+13. **[base Parts 2.FCStd](Part%205%20RCM/Electroculture/base%20Parts%202.FCStd)**
+14. **[base Parts 3.FCStd](Part%205%20RCM/Electroculture/base%20Parts%203.FCStd)**
+15. **[base Parts Antenna.FCStd](Part%205%20RCM/Electroculture/base%20Parts%20Antenna.FCStd)**
+16. **[base Parts 1.FCStd](Part%205%20RCM/Electroculture/base%20Parts%201.FCStd)**
+18. **[base for antenna.FCStd](Part%205%20RCM/Electroculture/base%20for%20antenna.FCStd)**
+19. **[base front.FCStd](Part%205%20RCM/Electroculture/base%20front.FCStd)**
+20. **[base sides.FCStd](Part%205%20RCM/Electroculture/base%20sides.FCStd)**
+21. **[base.FCStd](Part%205%20RCM/Electroculture/base.FCStd)**
+22. **[bolt 2.FCStd](Part%205%20RCM/Electroculture/bolt%202.FCStd)**
+23. **[bolt backside.FCStd](Part%205%20RCM/Electroculture/bolt%20backside.FCStd)**
+24. **[copper.FCStd](Part%205%20RCM/Electroculture/copper.FCStd)**
+25. **[copper 2.FCStd](Part%205%20RCM/Electroculture/copper%202.FCStd)**
+26. **[pin for rod through base.FCStd](Part%205%20RCM/Electroculture/pin%20for%20rod%20through%20base.FCStd)**
+27. **[solding spots.FCStd](Part%205%20RCM/Electroculture/solding%20spots.FCStd)**
+28. **[steel rod trough base.FCStd](Part%205%20RCM/Electroculture/steel%20rod%20trough%20base.FCStd)**
+29. **[tep part.FCStd](Part%205%20RCM/Electroculture/tep%20part.FCStd)**
+30. **[zink.FCStd](Part%205%20RCM/Electroculture/zink.FCStd)**
+31. **[zink 2.FCStd](Part%205%20RCM/Electroculture/zink%202.FCStd)**
 
 </details>
 
@@ -179,14 +178,14 @@ Vortex Based Mathematics (VBM). From part 1 now as a seperate document.
   <summary>Part 6 VBM: Contents</summary>
 
 1. **[VBM.pdf](VBM.pdf)**
-2. **[Alchemical alpha omega torus basis.png](Alchemical%20alpha%20omega%20torus%20basis.png)**
-3. **[Alchemical alpha omega torus.png](Alchemical%20alpha%20omega%20torus.png)**
-4. **[Module-12 Assembly.SLDASM](Module-12%20Assembly.SLDASM)**
-5. **[Module-12 Assembly.png](Module-12%20Assembly.png)**
-6. **[Module-12 Coil main.SLDPRT](Module-12%20Coil%20main.SLDPRT)**
-7. **[Module-12 Coil sub.SLDPRT](Module-12%20Coil%20sub.SLDPRT)**
-8. **[graph Nordic runes on zodiac.png](graph%20Nordic%20runes%20on%20zodiac.png)**
-
+2. **[Alchemical alpha omega torus basis.png](Part%206%20VBM/Alchemical%20alpha%20omega%20torus%20basis.png)**
+3. **[Alchemical alpha omega torus.png](Part%206%20VBM/Alchemical%20alpha%20omega%20torus.png)**
+4. **[Module-12 Assembly.FCStd](Part%206%20VBM/Module-12%20Assembly.FCStd)**
+5. **[Module-12 Assembly.png](Part%206%20VBM/Module-12%20Assembly.png)**
+6. **[Module-12 Coil main.FCStd](Part%206%20VBM/Module-12%20Coil%20main.FCStd)**
+7. **[Module-12 Coil sub.FCStd](Part%206%20VBM/Module-12%20Coil%20sub.FCStd)**
+8. **[wave Nordic runes on zodiac.png](Part%206%20VBM/Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20zodiac.png)**
+9. **[Nordic runes.png](Part%206%20VBM/Nordic%20runes.png)**
 </details>
 
 Part 7 GDS: Description 
@@ -197,14 +196,14 @@ Greek Duodecimal System (GDS). From part 1 now as a seperate document. This part
   <summary>Part 7 GDS: Contents</summary>
 
 1. **[GDS.pdf](GDS.pdf)**
-2. **[Comparison denary duodecimal circle 8.jpg](Comparison%20denary%20duodecimal%20circle%208.jpg)**
-3. **[Comparison denary duodecimal circle 12.jpg](Comparison%20denary%20duodecimal%20circle%2012.jpg)**
-4. **[Comparison denary duodecimal.jpg](Comparison%20denary%20duodecimal.jpg)**
-5. **[Denary arethmic.jpg](Denary%20arethmic.jpg)**
-6. **[Denary clock.jpg](Denary%20clock.jpg)**
-7. **[Duodecimal arethmic.jpg](uodecimal%20arethmic.jpg)**
-8. **[Duodecimal clock.jpg](Duodecimal%20clock.jpg)**
-9. **[GDS GMT.jpg](GDS%20GMT.jpg)**
+2. **[Comparison denary duodecimal circle 8.jpg](Part%207%20GDS/GDS/Comparison%20denary%20duodecimal%20circle%208.jpg)**
+3. **[Comparison denary duodecimal circle 12.jpg](Part%207%20GDS/GDS/Comparison%20denary%20duodecimal%20circle%2012.jpg)**
+4. **[Comparison denary duodecimal.jpg](Part%207%20GDS/GDS/Comparison%20denary%20duodecimal.jpg)**
+5. **[Denary arethmic.jpg](Part%207%20GDS/GDS/Denary%20arethmic.jpg)**
+6. **[Denary clock.jpg](Part%207%20GDS/GDS/Denary%20clock.jpg)**
+7. **[Duodecimal arethmic.jpg](Part%207%20GDS/GDS/Duodecimal%20arethmic.jpg)**
+8. **[Duodecimal clock.jpg](Part%207%20GDS/GDS/Duodecimal%20clock.jpg)**
+9. **[GDS GMT.jpg](Part%207%20GDS/GDS/GDS%20GMT.jpg)**
 
 </details>
 
@@ -216,10 +215,10 @@ Duodecimal Symmetric Phase Domain (DSPH). A theoretical and mathematical framewo
   <summary>Appendix: Contents</summary>
 
 1. **[DSPH.pdf](DSPH.pdf)**
-2. **[Chessboard Denary.jpg](Chessboard%20Denary.jpg)**
-3. **[Chessboard Duodecimal 15x15.jpg](Chessboard%20Duodecimal%2015x15.jpg)**
-4. **[Chessboard Duodecimal.jpg](Chessboard%20Duodecimal.jpg)**
-5. **[Chesspieces.jpg](Chesspieces.jpg)**
+2. **[Chessboard Denary.jpg](Part%208%20DSPH/Chessboard%20Denary.jpg)**
+3. **[Chessboard Duodecimal 15x15.jpg](Part%208%20DSPH/Chessboard%20Duodecimal%2015x15.jpg)**
+4. **[Chessboard Duodecimal.jpg](Part%208%20DSPH/Chessboard%20Duodecimal.jpg)**
+5. **[Chesspieces.jpg](Part%208%20DSPH/Chesspieces.jpg)**
 
 
 </details>
