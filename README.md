@@ -253,8 +253,10 @@ Appendix: Description
 Further documents supporting this repository and it's projects
 
 1. **[Authors note 21-6-2026.md](Authors%20note%2021-6-2026.txt)**
-2. **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**
-3. **[the secret life of plants referral](https://archive.org/details/secretlifeofplan00tomp/page/n3/mode/2up)**
+2. **[LICENSE_AGPL.txt](LICENSE_AGPL.txt)**
+3. **[LICENSE_OHLS.txt](LICENSE_OHLS.txt)**
+4. **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**
+5. **[the secret life of plants referral](https://archive.org/details/secretlifeofplan00tomp/page/n3/mode/2up)**
 <details>
 <summary>Appendix: Contents</summary>
 
