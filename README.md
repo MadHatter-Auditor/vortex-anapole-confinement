@@ -333,11 +333,12 @@ a short overvieuw of all of the releases so far.
 <details>
   <summary>versions</summary>
   
-1. v3.5.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.5.0)
-2. v3.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.0.0)
-3. v2.2.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.2.0)
-4. v2.1.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.1.0)
-5. v2.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.0.0)
-6. v1.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v1.0.0)
+1. v3.7.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.7.0)
+2. v3.5.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.5.0)
+3. v3.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.0.0)
+4. v2.2.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.2.0)
+5. v2.1.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.1.0)
+6. v2.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.0.0)
+7. v1.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v1.0.0)
 
 </details>
