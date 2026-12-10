@@ -95,18 +95,19 @@ Wu Xing Setun System (WXSS). An exploration that looks at whether the physical s
   <summary>Part 2 WXSS: Contents</summary>
 
 1. **[WXSS.pdf](WXSS.pdf)**
+<summary>Cadecus: Contents</summary>
+<details> 
+1. **[Elements overvieuw.png](Part%202%20WXSS/WXSS/Elements%20overvieuw.png)**
 2. **[Elements.png](Part%202%20WXSS/WXSS/Elements.png)**
-3. **[Elements overvieuw.png](Part%202%20WXSS/WXSS/Elements%20overvieuw.png)**
+3. **[Resistance -129.15 C.png](Part%202%20WXSS/WXSS/Resistance%20-129.15%20C.png)**
 4. **[Resistance 15 C.png](Part%202%20WXSS/WXSS/Resistance%2015%20C.png)**
-5. **[Resistance -129.15 C.png](Part%202%20WXSS/WXSS/Resistance%20-129.15%20C.png)**
-6. **[Wu Xing Leibniz YingYang Tetragrams.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz%20YingYang%20Tetragrams.png)**
+5. **[Setun Setup Wu Xing.png](Part%202%20WXSS/WXSS/Setun%20Setup%20Wu%20Xing.png)**
+6. **[Wu Xing Leibniz Final layer.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz%20Final%20layer.png)**
 7. **[Wu Xing Leibniz Octet.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz%20Octet.png)**
-8. **[Wu Xing Leibniz Final layer.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz%20Final%20layer.png)**
+8. **[Wu Xing Leibniz YingYang Tetragrams.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz%20YingYang%20Tetragrams.png)**
 9. **[Wu Xing Leibniz complete.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz%20complete.png)**
 10. **[Wu Xing Leibniz.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz.png)**
-11. **[Setun Setup Wu Xing.png](Part%202%20WXSS/WXSS/Setun%20Setup%20Wu%20Xing.png)**
-12. **[Wu Xing.pdf](Wu%20Xing.pdf)**
-
+</details>
 </details>
 
 Part 3 APM: Description 
