@@ -214,18 +214,19 @@ Part 6 VBM: Description
 =======================================================================
 Vortex Based Mathematics (VBM). From part 1 now as a seperate document.
 
+**[VBM.pdf](VBM.pdf)**
 <details>
-  <summary>Part 6 VBM: Contents</summary>
+<summary>Part 6 VBM: Contents</summary>
 
-1. **[VBM.pdf](VBM.pdf)**
-2. **[Alchemical alpha omega torus basis.png](Part%206%20VBM/Alchemical%20alpha%20omega%20torus%20basis.png)**
-3. **[Alchemical alpha omega torus.png](Part%206%20VBM/Alchemical%20alpha%20omega%20torus.png)**
-4. **[Module-12 Assembly.FCStd](Part%206%20VBM/Module-12%20Assembly.FCStd)**
-5. **[Module-12 Assembly.png](Part%206%20VBM/Module-12%20Assembly.png)**
-6. **[Module-12 Coil main.FCStd](Part%206%20VBM/Module-12%20Coil%20main.FCStd)**
-7. **[Module-12 Coil sub.FCStd](Part%206%20VBM/Module-12%20Coil%20sub.FCStd)**
-8. **[wave Nordic runes on zodiac.png](Part%206%20VBM/Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20zodiac.png)**
-9. **[Nordic runes.png](Part%206%20VBM/Nordic%20runes.png)**
+1. **[Nordic runes.png](Part%206%20VBM/Nordic%20runes.png)**
+2. **[VBM dodecagram Zodiac.png](Part%206%20VBM/VBM%20dodecagram%20Zodiac.png)**
+3. **[Zodiac coil complete.FCStd](Zodiac%20coil%20complete.FCStd)**
+4. **[Zodiac coil inner ring.FCStd](Part%206%20VBM/Zodiac%20coil%20inner%20ring.FCStd)**
+5. **[Zodiac coil outer ring.FCStd](Part%206%20VBM/Zodiac%20coil%20outer%20ring.FCStd)**
+6. **[Zodiac coil.png](Part%206%20VBM/Zodiac%20coil.png)**
+7. **[Alchemical alpha omega torus basis.png](Part%206%20VBM/Alchemical%20alpha%20omega%20torus%20basis.png)**
+8. **[Alchemical alpha omega torus.png](Part%206%20VBM/Alchemical%20alpha%20omega%20torus.png)**
+9. **[wave Nordic runes on zodiac.png](Part%206%20VBM/Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20zodiac.png)**
 </details>
 
 Part 7 GDS: Description 
