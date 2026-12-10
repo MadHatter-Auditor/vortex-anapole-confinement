@@ -14,6 +14,7 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 **[Base-12 Microcosm.pdf](Base-12%20Microcosm.pdf)**
 <details>
 <summary>Part 1 Base-12 Microcosm: Contents</summary>
+  
 1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
 2. **[Chessboard Denary.jpg](Part%201%20Base-12%20Microcosm/Chessboard%20Denary.jpg)**
 3. **[Chessboard Duodecimal.jpg](Part%201%20Base-12%20Microcosm/Chessboard%20Duodecimal.jpg)**
@@ -26,11 +27,13 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 10. **[wave Nordic runes on Zodiac.png](Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20Zodiac.png)**
 <summary>Cadecus: Contents</summary>
 <details>    
+  
 1. **[Bifilar Conical Caduceus Coil.jpg](Part%201%20Base-12%20Microcosm/Cadecus/Bifilar%20Conical%20Caduceus%20Coil.jpg)**
 2. **[Cadecus.FCStd](Part%201%20Base-12%20Microcosm/Cadecus/Cadecus.FCStd)**
 </details>
 <summary>Hieroglyphica monas: Contents</summary>
 <details>
+  
 1. **[Hiemona Coil Measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20measurements%20radius%20plus%20paths.jpg)**
 1. **[Hiemona Coil Paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20paths.jpg)**
 2. **[Hiemona Coil.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.FCStd)**
@@ -39,6 +42,7 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 </details>
 <summary>Seal of Hermes: Contents</summary>
 <details>
+  
 1. **[SOH Tower.png](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Tower.png)**
 2. **[SOH antenna - Sheet1.jpg](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20-%20Sheet1.jpg)**
 3. **[SOH Antenna p1 fractals.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20P1%20fractals.FCStd)**
@@ -51,6 +55,7 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 </details>
 <summary>Sri Yantra: Contents</summary>
 <details>
+  
 1. **[Sri Yantra Base Drawing.FCStd](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20Base%20Drawing.FCStd)**
 2. **[Sri yantra Coil.FCStd](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20Coil.FCStd)**
 3. **[Sri Yantra measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20measurements%20radius%20plus%20paths.jpg)**
@@ -60,12 +65,14 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 </details>
 <summary>Trailokya: Contents</summary>
 <details>
+  
 1. **[Trailokya coil paths.png](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil%20paths.png)**
 2. **[Trailokya coil.FCStd](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil.FCStd)**
 3. **[Trailokya coil.png](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil.png)**
 </details>
 <summary>VBM: Contents</summary>
 <details>
+  
 1. **[VBM 12p.png](Part%201%20Base-12%20Microcosm/VBM/VBM%2012p.png)**
 2. **[VBM dodecagram Zodiac.png](Part%201%20Base-12%20Microcosm/VBM/VBM%20dodecagram%20Zodiac.png)**
 3. **[VBM dodecagram.png](Part%201%20Base-12%20Microcosm/VBM/VBM%20dodecagram.png)**
