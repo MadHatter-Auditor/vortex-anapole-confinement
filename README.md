@@ -268,7 +268,7 @@ Notes from the author that document changes and additions.
   <summary>Authors notes: Content</summary>
 
 
-1. (10-12-26) Changed the map structure of the repository to make more overvieuw. Also switching from SolidWorks to FreeCAD, so all the files are converted to .FCStd files.
+1. (10-12-26) Changed the map structure of the repository to make more overvieuw. Also switching from SolidWorks to FreeCAD, so all the files are converted to .FCStd files. This because Solidworks is neither free nor working on linux. Especialy the latter was a big reason for the switch in drawing programs. Expect new drawings to take a bitt longer since a new program needs to get used to.
 2. (9-12-26) Uploaded new **[Report.pdf](Report.pdf)**.
 3. (23-11-26) Did a total rework of the **[Report.pdf](Report.pdf)**.
 4. (15-11-26) Uploaded and reworked latest **[Report.pdf](Report.pdf)**.
