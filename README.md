@@ -14,7 +14,21 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 **[Base-12 Microcosm.pdf](Base-12%20Microcosm.pdf)**
 <details>
 <summary>Part 1 Base-12 Microcosm: Contents</summary>
-            
+
+1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
+4. **[Denary clock.jpg](Part%201%20Base-12%20Microcosm/Denary%20clock.jpg)**
+6. **[Duodecimal clock.jpg](Part%201%20Base-12%20Microcosm/Duodecimal%20clock.jpg)**
+7. **[Base-12 Microcosm.pdf](Base-12%20Microcosm.pdf)**
+8. **[Bifilar Conical Caduceus Coil.jpg](Part%201%20Base-12%20Microcosm/Cadecus/Bifilar%20Conical%20Caduceus%20Coil.jpg)**
+9. **[Cadecus.FCStd](Part%201%20Base-12%20Microcosm/Cadecus/Cadecus.FCStd)**
+10. **[Chessboard Denary.jpg](Part%201%20Base-12%20Microcosm/Chessboard%20Denary.jpg)**
+11. **[Chessboard Duodecimal.jpg](Part%201%20Base-12%20Microcosm/Chessboard%20Duodecimal.jpg)**
+12. **[Chesspieces.jpg](Part%201%20Base-12%20Microcosm/Chesspieces.jpg)**
+13. **[Dodecagram.png](Part%201%20Base-12%20Microcosm/Dodecagram.png)**
+14. **[Handmap.jpg](Part%201%20Base-12%20Microcosm/Handmap.jpg)**
+38. **[wave Nordic runes on Zodiac.png](Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20Zodiac.png)**
+39. **[Nordic runes.jpg](Part%201%20Base-12%20Microcosm/Nordic%20runes.jpg)**
+      
 <summary>Cadecus: Contents</summary>
 <details>
             
@@ -79,20 +93,6 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 9. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
 10. **[Alchemical alpha omega torus.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus.png)**
 </details>
-
-1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
-4. **[Denary clock.jpg](Part%201%20Base-12%20Microcosm/Denary%20clock.jpg)**
-6. **[Duodecimal clock.jpg](Part%201%20Base-12%20Microcosm/Duodecimal%20clock.jpg)**
-7. **[Base-12 Microcosm.pdf](Base-12%20Microcosm.pdf)**
-8. **[Bifilar Conical Caduceus Coil.jpg](Part%201%20Base-12%20Microcosm/Cadecus/Bifilar%20Conical%20Caduceus%20Coil.jpg)**
-9. **[Cadecus.FCStd](Part%201%20Base-12%20Microcosm/Cadecus/Cadecus.FCStd)**
-10. **[Chessboard Denary.jpg](Part%201%20Base-12%20Microcosm/Chessboard%20Denary.jpg)**
-11. **[Chessboard Duodecimal.jpg](Part%201%20Base-12%20Microcosm/Chessboard%20Duodecimal.jpg)**
-12. **[Chesspieces.jpg](Part%201%20Base-12%20Microcosm/Chesspieces.jpg)**
-13. **[Dodecagram.png](Part%201%20Base-12%20Microcosm/Dodecagram.png)**
-14. **[Handmap.jpg](Part%201%20Base-12%20Microcosm/Handmap.jpg)**
-38. **[wave Nordic runes on Zodiac.png](Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20Zodiac.png)**
-39. **[Nordic runes.jpg](Part%201%20Base-12%20Microcosm/Nordic%20runes.jpg)**
 
 </details>
 
