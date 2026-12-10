@@ -27,7 +27,7 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 12. **[Chesspieces.jpg](Part%201%20Base-12%20Microcosm/Chesspieces.jpg)**
 13. **[Dodecagram.png](Part%201%20Base-12%20Microcosm/Dodecagram.png)**
 14. **[Handmap.jpg](Part%201%20Base-12%20Microcosm/Handmap.jpg)**
-15. **[Hiemona Coil Measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20Measurements%20radius%20plus%20paths.jpg)**
+15. **[Hiemona Coil Measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20measurements%20radius%20plus%20paths.jpg)**
 16. **[Hiemona Coil Paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20Paths.jpg)**
 17. **[Hiemona Coil.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.FCStd)**
 18. **[Hiemona Coil.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.jpg)**
@@ -36,9 +36,9 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 21. **[Zodiac coil outer ring.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20outer%20ring.FCStd)**
 22. **[Zodiac coil complete.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20complete.FCStd)**
 23. **[Zodiac coil.png](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil.png)**
-24. **[SOH Antenna p1 fractals.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Antenna%20p1%20fractals.FCStd)**
-25. **[SOH Antenna p2 base.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Antenna%20p2%20base.FCStd)**
-26. **[SOH Antenna complete.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Antenna%20complete.FCStd)**
+24. **[SOH Antenna p1 fractals.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20p1%20fractals.FCStd)**
+25. **[SOH Antenna p2 base.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20p2%20base.FCStd)**
+26. **[SOH Antenna complete.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20complete.FCStd)**
 27. **[SOH Tower.png](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Tower.png)**
 28. **[SOH fractals collours.png](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20fractals%20collours.png)**
 29. **[Seal of Hermes measurements.jpg](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/Seal%20of%20Hermes%20measurements.jpg)**
