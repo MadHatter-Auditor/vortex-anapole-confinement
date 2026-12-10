@@ -28,7 +28,7 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 13. **[Dodecagram.png](Part%201%20Base-12%20Microcosm/Dodecagram.png)**
 14. **[Handmap.jpg](Part%201%20Base-12%20Microcosm/Handmap.jpg)**
 15. **[Hiemona Coil Measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20measurements%20radius%20plus%20paths.jpg)**
-16. **[Hiemona Coil Paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20Paths.jpg)**
+16. **[Hiemona Coil Paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20paths.jpg)**
 17. **[Hiemona Coil.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.FCStd)**
 18. **[Hiemona Coil.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.jpg)**
 19. **[Hieroglyphica monas.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hieroglyphica%20monas.FCStd)**
