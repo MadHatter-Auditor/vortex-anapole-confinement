@@ -17,7 +17,6 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
     <details>
       <summary>Cadecus: Contents</summary>
           <details>
-            
             1. **[Bifilar Conical Caduceus Coil.jpg](Part%201%20Base-12%20Microcosm/Cadecus/Bifilar%20Conical%20Caduceus%20Coil.jpg)**
             2. **[Cadecus.FCStd](Part%201%20Base-12%20Microcosm/Cadecus/Cadecus.FCStd)**
           </details>
