@@ -50,8 +50,8 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 35. **[Trailokya coil.FCStd](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil.FCStd)**
 36. **[Trailokya coil.png](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil.png)**
 37. **[Trailokya coil paths.png](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil%20paths.png)**
-38. **[wave Nordic runes on zodiac.png](Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20zodiac.png)**
-39. **[Nordic runes.png](Part%201%20Base-12%20Microcosm/Nordic%20runes.png)**
+38. **[wave Nordic runes on Zodiac.png](Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20Zodiac.png)**
+39. **[Nordic runes.jpg](Part%201%20Base-12%20Microcosm/Nordic%20runes.jpg)**
 
 
 </details>
