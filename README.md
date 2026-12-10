@@ -91,10 +91,10 @@ Part 2 WXSS: Description
 
 Wu Xing Setun System (WXSS). An exploration that looks at whether the physical size and electrical resistance of atoms can be mapped in a 12-division, and the mapping of the I Ching through form and function to create a new kind of computer hardware based on 5 physical states leveraging the Setun setup.
 
+**[WXSS.pdf](WXSS.pdf)**
 <details>
-  <summary>Part 2 WXSS: Contents</summary>
+<summary>Part 2 WXSS: Contents</summary>
 
-1. **[WXSS.pdf](WXSS.pdf)**
 <summary>Cadecus: Contents</summary>
 <details> 
 1. **[Elements overvieuw.png](Part%202%20WXSS/WXSS/Elements%20overvieuw.png)**
