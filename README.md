@@ -14,8 +14,8 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 **[Base-12 Microcosm.pdf](Base-12%20Microcosm.pdf)**
 <details>
 <summary>Part 1 Base-12 Microcosm: Contents</summary>
-1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
-2. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
+**[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
+**[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
 
 <summary>Cadecus: Contents</summary>
 <details>
