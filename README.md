@@ -86,7 +86,8 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 </details>
 </details>
 
-Part 2 WXSS: Description =======================================================================
+Part 2 WXSS: Description 
+=======================================================================
 
 Wu Xing Setun System (WXSS). An exploration that looks at whether the physical size and electrical resistance of atoms can be mapped in a 12-division, and the mapping of the I Ching through form and function to create a new kind of computer hardware based on 5 physical states leveraging the Setun setup.
 
