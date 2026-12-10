@@ -21,6 +21,12 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
             2. **[Cadecus.FCStd](Part%201%20Base-12%20Microcosm/Cadecus/Cadecus.FCStd)**
       <summary>Hieroglyphica monas: Contents</summary>
           <details>
+            1. **[Hiemona Coil Measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20measurements%20radius%20plus%20paths.jpg)**
+            1. **[Hiemona Coil Paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20paths.jpg)**
+            2. **[Hiemona Coil.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.FCStd)**
+            3. **[Hiemona Coil.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.jpg)**
+            4. **[Hieroglyphica monas.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hieroglyphica%20monas.FCStd)**
+
             
 1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
 2. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
@@ -35,11 +41,8 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 12. **[Chesspieces.jpg](Part%201%20Base-12%20Microcosm/Chesspieces.jpg)**
 13. **[Dodecagram.png](Part%201%20Base-12%20Microcosm/Dodecagram.png)**
 14. **[Handmap.jpg](Part%201%20Base-12%20Microcosm/Handmap.jpg)**
-15. **[Hiemona Coil Measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20measurements%20radius%20plus%20paths.jpg)**
-16. **[Hiemona Coil Paths.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil%20paths.jpg)**
-17. **[Hiemona Coil.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.FCStd)**
-18. **[Hiemona Coil.jpg](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hiemona%20Coil.jpg)**
-19. **[Hieroglyphica monas.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hieroglyphica%20monas.FCStd)**
+
+
 20. **[Zodiac coil inner ring.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20inner%20ring.FCStd)**
 21. **[Zodiac coil outer ring.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20outer%20ring.FCStd)**
 22. **[Zodiac coil complete.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20complete.FCStd)**
