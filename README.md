@@ -36,8 +36,8 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 21. **[Zodiac coil outer ring.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20outer%20ring.FCStd)**
 22. **[Zodiac coil complete.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20complete.FCStd)**
 23. **[Zodiac coil.png](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil.png)**
-24. **[SOH Antenna p1 fractals.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20p1%20fractals.FCStd)**
-25. **[SOH Antenna p2 base.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20p2%20base.FCStd)**
+24. **[SOH Antenna p1 fractals.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20P1%20fractals.FCStd)**
+25. **[SOH Antenna p2 base.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20P2%20base.FCStd)**
 26. **[SOH Antenna complete.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20complete.FCStd)**
 27. **[SOH Tower.png](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Tower.png)**
 28. **[SOH fractals collours.png](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20fractals%20collours.png)**
