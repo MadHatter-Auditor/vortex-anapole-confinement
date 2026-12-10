@@ -15,9 +15,6 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 <details>
 <summary>Part 1 Base-12 Microcosm: Contents</summary>
             
-1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
-2. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
-
 <summary>Cadecus: Contents</summary>
 <details>
             
@@ -35,10 +32,55 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 4. **[Hieroglyphica monas.FCStd](Part%201%20Base-12%20Microcosm/Hieroglyphica%20monas/Hieroglyphica%20monas.FCStd)**
 </details>
 
-            
+<summary>Seal of Hermes: Contents</summary>
+<details>
+
+1. **[SOH Tower.png](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Tower.png)**
+2. **[SOH antenna - Sheet1.jpg](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20-%20Sheet1.jpg)**
+3. **[SOH Antenna p1 fractals.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20P1%20fractals.FCStd)**
+4. **[SOH Antenna p2 base.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20P2%20base.FCStd)**
+5. **[SOH Antenna complete.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20complete.FCStd)**
+6. **[SOH fractals collours.png](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20fractals%20collours.png)**
+7. **[Seal of Hermes measurements.jpg](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/Seal%20of%20Hermes%20measurements.jpg)**
+8. **[Seal of Hermes.jpg](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/Seal%20of%20Hermes.jpg)**
+9. **[Seal of Hermes symbol.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/Seal%20of%20hermes%20symbol.FCStd)**
+</details>
+
+<summary>Sri Yantra: Contents</summary>
+<details>
+
+1. **[Sri Yantra Base Drawing.FCStd](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20Base%20Drawing.FCStd)**
+2. **[Sri yantra Coil.FCStd](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20Coil.FCStd)**
+3. **[Sri Yantra measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20measurements%20radius%20plus%20paths.jpg)**
+4. **[Sri Yantra measurements radius.jpg](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20measurements%20radius.jpg)**
+5. **[Sri Yantra measurements.jpg](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20measurements.jpg)**
+6. **[Sri Yantra.jpg](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra.jpg)**
+</details>
+
+<summary>Trailokya: Contents</summary>
+<details>
+
+1. **[Trailokya coil paths.png](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil%20paths.png)**
+2. **[Trailokya coil.FCStd](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil.FCStd)**
+3. **[Trailokya coil.png](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil.png)**
+</details>
+
+<summary>VBM: Contents</summary>
+<details>
+
+1. **[VBM 12p.png](Part%201%20Base-12%20Microcosm/VBM/VBM%2012p.png)**
+2. **[VBM dodecagram Zodiac.png](Part%201%20Base-12%20Microcosm/VBM/VBM%20dodecagram%20Zodiac.png)**
+3. **[VBM dodecagram.png](Part%201%20Base-12%20Microcosm/VBM/VBM%20dodecagram.png)**
+4. **[VBM grid base-12.png](Part%201%20Base-12%20Microcosm/VBM/VBM%20grid%20base-12.png)**
+5. **[Zodiac coil complete.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20complete.FCStd)**
+6. **[Zodiac coil inner ring.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20inner%20ring.FCStd)**
+7. **[Zodiac coil outer ring.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20outer%20ring.FCStd)**
+8. **[Zodiac coil.png](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil.png)**
+9. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
+10. **[Alchemical alpha omega torus.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus.png)**
+<details>
+
 1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
-2. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
-3. **[Alchemical alpha omega torus.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus.png)**
 4. **[Denary clock.jpg](Part%201%20Base-12%20Microcosm/Denary%20clock.jpg)**
 6. **[Duodecimal clock.jpg](Part%201%20Base-12%20Microcosm/Duodecimal%20clock.jpg)**
 7. **[Base-12 Microcosm.pdf](Base-12%20Microcosm.pdf)**
@@ -49,29 +91,8 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 12. **[Chesspieces.jpg](Part%201%20Base-12%20Microcosm/Chesspieces.jpg)**
 13. **[Dodecagram.png](Part%201%20Base-12%20Microcosm/Dodecagram.png)**
 14. **[Handmap.jpg](Part%201%20Base-12%20Microcosm/Handmap.jpg)**
-
-
-20. **[Zodiac coil inner ring.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20inner%20ring.FCStd)**
-21. **[Zodiac coil outer ring.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20outer%20ring.FCStd)**
-22. **[Zodiac coil complete.FCStd](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil%20complete.FCStd)**
-23. **[Zodiac coil.png](Part%201%20Base-12%20Microcosm/VBM/Zodiac%20coil.png)**
-24. **[SOH Antenna p1 fractals.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20P1%20fractals.FCStd)**
-25. **[SOH Antenna p2 base.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20P2%20base.FCStd)**
-26. **[SOH Antenna complete.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20antenna%20complete.FCStd)**
-27. **[SOH Tower.png](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20Tower.png)**
-28. **[SOH fractals collours.png](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/SOH%20fractals%20collours.png)**
-29. **[Seal of Hermes measurements.jpg](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/Seal%20of%20Hermes%20measurements.jpg)**
-30. **[Seal of Hermes symbol.FCStd](Part%201%20Base-12%20Microcosm/Seal%20of%20Hermes/Seal%20of%20hermes%20symbol.FCStd)**
-31. **[Sri Yantra Base Drawing.FCStd](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20Base%20Drawing.FCStd)**
-32. **[Sri yantra Coil.FCStd](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20Coil.FCStd)**
-33. **[Sri Yantra measurements radius plus paths.jpg](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20measurements%20radius%20plus%20paths.jpg)**
-34. **[Sri Yantra measurements radius.jpg](Part%201%20Base-12%20Microcosm/Sri%20Yantra/Sri%20Yantra%20measurements%20radius.jpg)**
-35. **[Trailokya coil.FCStd](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil.FCStd)**
-36. **[Trailokya coil.png](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil.png)**
-37. **[Trailokya coil paths.png](Part%201%20Base-12%20Microcosm/Trailokya/Trailokya%20coil%20paths.png)**
 38. **[wave Nordic runes on Zodiac.png](Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20Zodiac.png)**
 39. **[Nordic runes.jpg](Part%201%20Base-12%20Microcosm/Nordic%20runes.jpg)**
-
 
 </details>
 
