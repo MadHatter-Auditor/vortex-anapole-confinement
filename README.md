@@ -95,8 +95,9 @@ Wu Xing Setun System (WXSS). An exploration that looks at whether the physical s
 <details>
 <summary>Part 2 WXSS: Contents</summary>
 
-<summary>Cadecus: Contents</summary>
+<summary>WXSS: Contents</summary>
 <details> 
+  
 1. **[Elements overvieuw.png](Part%202%20WXSS/WXSS/Elements%20overvieuw.png)**
 2. **[Elements.png](Part%202%20WXSS/WXSS/Elements.png)**
 3. **[Resistance -129.15 C.png](Part%202%20WXSS/WXSS/Resistance%20-129.15%20C.png)**
