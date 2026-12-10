@@ -120,11 +120,11 @@ Tetravigesimal Soyga Framework (TSF). Mapping the mathematical rhythm of the Col
   <summary>Part 4 TSF: Contents</summary>
 
 1. **[TSF.pdf](TSF.pdf)**
-2. **[Greek Collatz Soyga Matrix colloured.jpg](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix%20colloured.jpg)**
+2. **[Greek Collatz Soyga Matrix Colloured.jpg](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix%20Colloured.jpg)**
 3. **[Greek Collatz Soyga Matrix colloured.xlsx](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix%20colloured.xlsx)**
 4. **[Greek Collatz Soyga Matrix.jpg](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix.jpg)**
 5. **[Greek Collatz Soyga Matrix.xlsx](Part%204%20TSF/soyga/Greek%20Collatz%20Soyga%20Matrix.xlsx)**
-6. **[Greek Soyga Matrix colloured.jpg](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix%20colloured.jpg)**
+6. **[Greek Soyga Matrix Colloured.jpg](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix%20Colloured.jpg)**
 7. **[Greek Soyga Matrix colloured.xlsx](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix%20colloured.xlsx)**
 8. **[Greek Soyga Matrix.xlsx](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix.jpg)**
 9. **[Greek Soyga Matrix.xlsx](Part%204%20TSF/soyga/Greek%20Soyga%20Matrix.xlsx)**
