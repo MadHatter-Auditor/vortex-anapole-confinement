@@ -268,7 +268,7 @@ Notes from the author that document changes and additions.
   <summary>Authors notes: Content</summary>
 
 
-1. (10-12-26) Changed the map structure of the repository to make more overvieuw. Also switching from SolidWorks to FreeCAD, so all the files are converted to .FCStd files. This because Solidworks is neither free nor working on linux. Especialy the latter was a big reason for the switch in drawing programs. Expect new drawings to take a bitt longer since a new program needs to get used to.
+1. (10-12-26) Changed the map structure of the repository to make more overvieuw. Also switching from SolidWorks to FreeCAD, so all the files are converted to .FCStd files. This because Solidworks is neither free nor working on linux. Especialy the latter was a big reason for the switch in drawing programs. Expect new drawings to take a bitt longer since a new program needs to get used to. Also deleted the older versions and made the latest version v3.7.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.7.0)
 2. (9-12-26) Uploaded new **[Report.pdf](Report.pdf)**.
 3. (23-11-26) Did a total rework of the **[Report.pdf](Report.pdf)**.
 4. (15-11-26) Uploaded and reworked latest **[Report.pdf](Report.pdf)**.
@@ -291,7 +291,7 @@ Notes from the author that document changes and additions.
 21. (19-9-26) Reworked and reuploaded **[Wu Xing Leibniz YingYang Tetragrams.png](Wu%20Xing%20Leibniz%20YingYang%20Tetragrams.png)** **[Wu Xing Leibniz Octet.png](Wu%20Xing%20Leibniz%20Octet.png)**, **[Wu Xing Leibniz Final layer.png](Wu%20Xing%20Leibniz%20Final%20layer.png)**, **[Wu Xing Leibniz complete.png](Wu%20Xing%20Leibniz%20complete.png)** and **[Wu Xing Leibniz.png](Wu%20Xing%20Leibniz.png)**
 22. (13-9-26) reworked **[Wu Xing Leibniz.png](Wu%20Xing%20Leibniz.png)** and **[Wu Xing Hardware Architecture.pdf](Wu%20Xing%20Hardware%20Architecture.pdf)**. Added the subdivisions Yin/Yang, Tetragrams, Octets and final rows in the diagram. Also reuploaded **[Wu Xing Leibniz complete rows.png](Wu%20Xing%20Leibniz%20complete%20rows.png)**, the latter is just a small visual update witch also proved unnesesary difficult to upload correctly, so i renamed it also to Wu Xing Leibniz complete rows because that fixed it..
 23. (12-9-26) little fix, **[Wu Xing Hardware Architecture.pdf](WXSS.pdf)**
-24. (11-9-2026) New update of **[Wu Xing Hardware Architecture.pdf](WXSS.pdf)**, added whole new chapters and uploaded; **[Elements.png](Elements%20.png)**, **[Elements overvieuw.png](Elements%20overvieuw.png)**, **[Resistance 15 C.png](Resistance%2015%20C.png)**, **[Resistance -129.15 C.png](Resistance%20-129.15%20C.png)**, **[Wu Xing Leibniz YingYang Tetragrams.png](Wu%20Xing%20Leibniz%20YingYang%20Tetragrams.png)**, **[Wu Xing Leibniz Octet.png](Wu%20Xing%20Leibniz%20Octet.png)**,  **[Wu Xing Leibniz Final layer.png](Wu%20Xing%20Leibniz%20Final%20layer.png)**, **[Wu Xing Leibniz Complete.png](Wu%20Xing%20Leibniz%20Complete.png)**, **[Wu Xing Leibniz.png](Wu%20Xing%20Leibniz.png)** and **[Setun Setup Wu Xing.png](Setun%20Setup%20Wu%20Xing.png)**. Also now the official release of version v3.5.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.5.0)
+24. (11-9-2026) New update of **[Wu Xing Hardware Architecture.pdf](WXSS.pdf)**, added whole new chapters and uploaded; **[Elements.png](Elements%20.png)**, **[Elements overvieuw.png](Elements%20overvieuw.png)**, **[Resistance 15 C.png](Resistance%2015%20C.png)**, **[Resistance -129.15 C.png](Resistance%20-129.15%20C.png)**, **[Wu Xing Leibniz YingYang Tetragrams.png](Wu%20Xing%20Leibniz%20YingYang%20Tetragrams.png)**, **[Wu Xing Leibniz Octet.png](Wu%20Xing%20Leibniz%20Octet.png)**,  **[Wu Xing Leibniz Final layer.png](Wu%20Xing%20Leibniz%20Final%20layer.png)**, **[Wu Xing Leibniz Complete.png](Wu%20Xing%20Leibniz%20Complete.png)**, **[Wu Xing Leibniz.png](Wu%20Xing%20Leibniz.png)** and **[Setun Setup Wu Xing.png](Setun%20Setup%20Wu%20Xing.png)**. Also now the official release of version v3.5.0 ''deleted''
 25. (10-9-26) revised [Part 2 WXSS](#part-2-WXSS-description) description. and put the files formerly from part 2 (**[RC Simple coil.SLDPRT](RC%20Simple%20coil.SLDPRT)** **[RC Simple coil.jpg](RC%20Simple%20coil.jpg)** **[RC Split Ring Resonator Drawing.SLDPRT](RC%20Split%20Ring%20Resonator%20Drawing.SLDPRT)** **[RC Split Ring Resonator Drawing.png](RC%20Split%20Ring%20Resonator%20Drawing.png)** **[RC Thin Wire Raster.SLDPRT](RC%20Thin%20Wire%20Raster.SLDPRT)** **[RC Thin Wire Raster.png](RC%20Thin%20Wire%20Raster.png)**) to appendix and added an placeholder in part 2 for upcoming update on that part. Update is nearly finished and will be published either today or tommorow.
 26. (6-9-26) Uploaded the new Report.pdf. Concerning the update: due to adding entirely new chapters and revisiting older parts, it is taking some time. I bit off more than I could chew, so the announcement was placed too early. I plan on finishing it within the next week or so.
 27. (24-8-26) Updating and heavely reworking part two and possibly renaming it yet again in the future or either splitting it up due to new findings. Also uploaded the new **[Report.pdf](Report.pdf)** and reworked the links in the readme.
@@ -301,21 +301,21 @@ Notes from the author that document changes and additions.
 31. (11-8-26) Added the 6th 9 day' report.png, and the 9 day'reports 5.png (moved to **[Report.pdf](Report.pdf)** ).
 32. (9-8-26) Added a link to discussions (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/discussions) at the top of the readme.
 33. (8-8-26) Reuploaded the last files to clean up the repository, now besides the name you can see if the file is part of Appendix,REPORT,part 1,2,3,4 or 5.
-34. (31-7-26) Removed the special mention and referral from the README due to an update in repository stars, the referal link also gave a 404. Further now the release of v3.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.0.0)
+34. (31-7-26) Removed the special mention and referral from the README due to an update in repository stars, the referal link also gave a 404. Further now the release of v3.0.0 ''deleted''
 35. (30-7-26) Updated the [soyga](TSF.pdf) with a new chapter, also added **[Greek Collatz Soyga Matrix Blocks.xlsx](Greek%20Collatz%20Soyga%20Matrix%20Blocks.xlsx)** for people to look deaper into the logica from the new chapters, later reuploaded soyga.pdf due to an expansions in the last chapter. PS special mention to (missing link) for the first star on this repository! It means a lott and for people discovering this repository i would recomment to have a look at his work, also i changed the name of (formerly) material roadmap into **[Wu Xing Hardware Architecture.pdf](WXSS.pdf)** in part 2, seemed more appropriate. also did a heavy update to the readme with the additions of descriptions and lastly i updated the **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**
 36. (29-7-26) Added the 5th 9 day' report.png, and 9 day'reports 4.png (moved to **[Report.pdf](Report.pdf)** ).
 37. (24-7-26) Here is a rough digitalization of Mees Diagrams **[Mees Diagrams "The Book of Signs".pdf](Mees%20Diagrams%20''The%20book%20of%20signs''.pdf)**, this is from personal collection. PEACE PEACE PEACE!
-38. (19-7-26) Made a new release under version 2.2.0. (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.2.0)
+38. (19-7-26) Made a new release under version 2.2.0. ''deleted''
 39. (17-7-26) Added the 4th 9 day' report.png and 9 day'reports 3.png (moved to **[Report.pdf](Report.pdf)** ), a great thanks to all who are interested! <3. also made slight changes to repository, to remove bloat the .SLDDRW files are removed since there are also drawings and the sourcefiles present. a bitt overkill i would say..
 40. (16-7-26) Updated the [licenses](LICENSE) to AGPL-3.0-only and made shure i put it down as correctly as i could. also initiated contact with an local university in order to digitalize my personal collection of the works of G.H.Mees, this is is a personal effort to combat lost media.
 41. (15-7-26) Updated the [soyga](TSF.pdf), now with the Collatz matrix included, made the [license](LICENSE) a dual license and reworked readme.
 42. (4-7-26) Added the  3rd 9 day' report.png , 9 day'reports 2.png (moved to **[Report.pdf](Report.pdf)** ) and reworked the readme.
 43. (3-7-26) Added [part 5 RCM.](#part-5-RCM-description) electroculture apparatus blueprints, **[Justin Christofleau - Electroculture (English) - 1927.pdf](Justin%20Christofleau%20-%20Electroculture%20(english)%20-%201927.pdf)** to appendix, also adding a new chapter to the [soyga](TSF.pdf), an update to that is incoming.
-44. (21-6-26) Made a new release under version 2.1.0, (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.1.0) added the 2nd 9 day' report.png,9 day'reports.png (moved to **[Report.pdf](Report.pdf)** ) and **[Authors note 21-6-2026.md](Authors%20note%2021-6-2026.txt)** and updated readme accordingly VIVAT SOL ET IGNIS SACER!
+44. (21-6-26) Made a new release under version 2.1.0, ''deleted'' added the 2nd 9 day' report.png,9 day'reports.png (moved to **[Report.pdf](Report.pdf)** ) and **[Authors note 21-6-2026.md](Authors%20note%2021-6-2026.txt)** and updated readme accordingly VIVAT SOL ET IGNIS SACER!
 45. (19-6-26) Added [part 4 soyga](#part-4-soyga-description), including xlsx files for transparancy.
 46. (18-6-26) I got approved to post on hackaday so the project is online there (https://hackaday.io/project/205951-vortex-anapole-confinement), also added **[Zodiac coil.png](Zodiac%20coil.png)** wich i forgot to add.
 47. (17-6-26) Buisy with something new, expect an update with some findings somewhere in the upcoming day's.
-48. (11-6-26) Made a new release under version 2.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.0.0)
+48. (11-6-26) Made a new release under version 2.0.0 ''deleted''
 49. (8-6-26) Deleted my reddit profile because of the ban and no responce even while being polite, i do not waste my time with them so i deleted my info since it has no purpose besides being a reminder and added 1st 9 day' report.png (moved to **[Report.pdf](Report.pdf)** ). ALEA IACTA EST!
 50. (7-6-26) Added [The Asterion Perun Machine](#part-3-APM-description) and reworked readme.
 51. (4-6-26) Added The **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**, updated the **[Wu Xing Hardware Architecture.pdf](WXSS.pdf)** with the adding of a new section in the material roadmap about the Leibniz' Binary System and Shao Yong's "Yijing and another new section in the material roadmap called: The Wu Xing binary system, defined using π and reworked README to provide a more clear overvieuw.
@@ -334,11 +334,11 @@ a short overvieuw of all of the releases so far.
   <summary>versions</summary>
   
 1. v3.7.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.7.0)
-2. v3.5.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.5.0)
-3. v3.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.0.0)
-4. v2.2.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.2.0)
-5. v2.1.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.1.0)
-6. v2.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v2.0.0)
-7. v1.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v1.0.0)
+2. v3.5.0 ''deleted''
+3. v3.0.0 ''deleted''
+4. v2.2.0 ''deleted''
+5. v2.1.0 ''deleted''
+6. v2.0.0 ''deleted''
+7. v1.0.0 ''deleted''
 
 </details>
