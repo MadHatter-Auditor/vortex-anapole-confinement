@@ -11,9 +11,17 @@ Part 1 Base-12 Microcosm: Description
 
 A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based Mathematics, ancient sacred geometries (Shri Yantra, Sigillum Dei), and runic matrices into verifier-ready electrodynamic field-cancellation protocols."
 
+**[Base-12 Microcosm.pdf](Base-12%20Microcosm.pdf)**
 <details>
   <summary>Part 1 Base-12 Microcosm: Contents</summary>
-
+    <details>
+      <summary>Cadecus: Contents</summary>
+          <details>
+            1. **[Bifilar Conical Caduceus Coil.jpg](Part%201%20Base-12%20Microcosm/Cadecus/Bifilar%20Conical%20Caduceus%20Coil.jpg)**
+            2. **[Cadecus.FCStd](Part%201%20Base-12%20Microcosm/Cadecus/Cadecus.FCStd)**
+      <summary>Hieroglyphica monas: Contents</summary>
+          <details>
+            
 1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
 2. **[Alchemical alpha omega torus basis.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus%20basis.png)**
 3. **[Alchemical alpha omega torus.png](Part%201%20Base-12%20Microcosm/VBM/alchemical%20alpha%20omega%20torus.png)**
