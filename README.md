@@ -109,7 +109,7 @@ Wu Xing Setun System (WXSS). An exploration that looks at whether the physical s
 <details>
 <summary>Part 2 WXSS/WXSS: Contents</summary>
 
-![Wu Xing Leibniz complete.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz%20complete.png)
+![Wu Xing Leibniz.png](Part%202%20WXSS/WXSS/Wu%20Xing%20Leibniz.png)
 
 1. **[Elements overvieuw.png](Part%202%20WXSS/WXSS/Elements%20overvieuw.png)**
 2. **[Elements.png](Part%202%20WXSS/WXSS/Elements.png)**
@@ -323,7 +323,7 @@ Notes from the author that document changes and additions.
   <summary>Authors notes: Content</summary>
 
 
-1. (23-12-26) Put in some pictures in the readme to help with oversight.
+1. (23-12-26) Put in some pictures in the readme to help with oversight. Also did some cleanup and fixed some mistakes in the repository.
 2. (20-12-26) Yesterday i uploaded the new **[Report.pdf](Report.pdf)**, apologies for taking long with the updates, irl delay's.
 3. (10-12-26) Changed the map structure of the repository to make more overvieuw. Also switching from SolidWorks to FreeCAD, so all the files are converted to .FCStd files. This because Solidworks is neither free nor working on linux. Especialy the latter was a big reason for the switch in drawing programs. Expect new drawings to take a bitt longer since a new program needs to get used to. Also deleted the older versions and made the latest version v3.7.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.7.0)
 4. (9-12-26) Uploaded new **[Report.pdf](Report.pdf)**.
