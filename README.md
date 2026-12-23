@@ -15,7 +15,7 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 <details>
 <summary>Part 1 Base-12 Microcosm: Contents</summary>
 
-![Nordic runes.jpg](Part%201%20Base-12%20Microcosm/Nordic%20runes.jpg)
+![wave Nordic runes on Zodiac.png](Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20Zodiac.png)
 
 1. **[Akhenaten grid.png](Part%201%20Base-12%20Microcosm/Akhenaten%20grid.png)**
 2. **[Chessboard Denary.jpg](Part%201%20Base-12%20Microcosm/Chessboard%20Denary.jpg)**
