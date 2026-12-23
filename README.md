@@ -186,16 +186,16 @@ Revised Christofleau Machine (RCM). Revising a 1927 atmospheric energy patent in
 <details>
 <summary>Part 5 RCM/Electroculture: Contents</summary>
 
-![Complete RCM.png](Complete%20RCM.png)
+![Complete RCM.png](Part%205%20RCM/Electroculture/Complete%20RCM.png)
 
 1. **[Allen component.FCStd](Part%205%20RCM/Electroculture/Allen%20component.FCStd)**
 2. **[Base parts 1.png](Part%205%20RCM/Electroculture/Base%20parts%201.png)**
 3. **[Base parts 2.png](Part%205%20RCM/Electroculture/Base%20parts%202.png)**
 4. **[Base parts 3.png](Part%205%20RCM/Electroculture/Base%20parts%203.png)**
 5. **[Base parts and Galvanic Cell.FCStd](Base%20parts%20and%20Galvanic%20Cell.FCStd)**
-6. **[Complete RCM.png](Complete%20RCM.png)**
-7. **[Complete.FCStd](Complete.SLDASM)**
-8. **[Galvanic Cell.FCStd](Galvanic%20Cell.SLDASM)**
+6. **[Complete RCM.png](Part%205%20RCM/Electroculture/Complete%20RCM.png)**
+7. **[Complete.FCStd](Part%205%20RCM/Electroculture/Complete.SLDASM)**
+8. **[Galvanic Cell.FCStd](Part%205%20RCM/Electroculture/Galvanic%20Cell.FCStd)**
 9. **[antenna and TEP.FCStd](Part%205%20RCM/Electroculture/antenna%20and%20TEP.FCStd)**
 10. **[antenna spikes.FCStd](Part%205%20RCM/Electroculture/antenna%20spikes.FCStd)**
 11. **[antenna.FCStd](Part%205%20RCM/Electroculture/antenna.FCStd)**
