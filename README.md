@@ -27,6 +27,7 @@ A foundational duodecimal (Base-12) spatial framework reconciling Vortex Based M
 10. **[wave Nordic runes on Zodiac.png](Part%201%20Base-12%20Microcosm/wave%20Nordic%20runes%20on%20Zodiac.png)**
 <summary>Cadecus: Contents</summary>
 <details>    
+  
 ![Bifilar Conical Caduceus Coil.jpg](Part%201%20Base-12%20Microcosm/Cadecus/Bifilar%20Conical%20Caduceus%20Coil.jpg)
 
 1. **[Bifilar Conical Caduceus Coil.jpg](Part%201%20Base-12%20Microcosm/Cadecus/Bifilar%20Conical%20Caduceus%20Coil.jpg)**
