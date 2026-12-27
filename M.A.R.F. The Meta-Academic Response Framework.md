@@ -54,7 +54,7 @@ Lack of empirical measurement data.
 (https://www.youtube.com/watch?v=2vlJbwKiH68)
 </details>
 
-In responce to how the M.A.R.F. is put together.
+In responce to critisism about the M.A.R.F.
 =======================================================================
 
 <details>
