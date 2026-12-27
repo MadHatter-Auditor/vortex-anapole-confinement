@@ -76,5 +76,5 @@ Madhu naktaṃ utoṣaso madhumat pārthivaṃ rajaḥ, madhu dyaur astu naḥ p
 "Bhavatu sabba-maṅgalaṃ, rakkhantu sabba-devatā; sabba-buddhānubhāvena sadā sotthī bhavantu te.
 (May you be blessed in every way, may all protective beings guard you well; and by the power of all the Buddhas, may you be safe and well forevermore.)
 
-धन्यवादाः साधो एकरस, सद्गतिप्राप्तिरस्तु।
+धन्यवादाः साधो एकरस, सद्गतिप्राप्तिरस्तु।<br>
 PEACE!!!                                         PEACE!!!                                         PEACE!!!
