@@ -1,10 +1,10 @@
 M.A.R.F. The Meta-Academic Response Framework.
 =======================================================================
 Every link has its deep meaning. This is a response, test, filter, and explanation all in one.
-Sometimes literal, sometimes figuratively.
-Sometimes satirical, sometimes direct.
-If the pride is true and deserved, then this will be easy to understand and bring a smile.
-If not, expect the same response a child would give; if so, use that reflection.
+- Sometimes literal, sometimes figuratively.
+- Sometimes satirical, sometimes direct.
+- If the pride is true and deserved, then this will be easy to understand and bring a smile.
+- If not, expect the same response a child would give; if so, use that reflection.
 
 In responce to a lack of peer revieuws
 =======================================================================
