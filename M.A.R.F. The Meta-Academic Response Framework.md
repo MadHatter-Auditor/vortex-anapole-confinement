@@ -6,6 +6,8 @@ Every link has its deep meaning. This is a response, test, filter, and explanati
 - If the pride is true and deserved, then this will be easy to understand and bring a smile.
 - If not, expect the same response a child would give; if so, use that reflection.
 
+Qui habet aures audiendi, audiat.!
+
 In responce to a lack of peer revieuws
 =======================================================================
 
