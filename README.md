@@ -343,7 +343,7 @@ Notes from the author that document changes and additions.
   <summary>Authors notes: Content</summary>
 
 
-1. (27-12-26) Added a small description to the **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**. Also renamed point 7 to be more direct and added point 8 'On the note of attitude and monetary motivation.' Also renamed and reworked the authors note into **[MANIFESTO.md](MANIFESTO.md)**.
+1. (27-12-26) Added a small description to the **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**. Also renamed point 7 to be more direct and added point 8 'On the note of attitude and monetary motivation.' Also renamed and reworked the authors note into **[MANIFESTO.md](MANIFESTO.md)**. Released v4.0.1 patch (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v4.0.1)
 2. (26-12-26) The christmass update is here with the new Asteriun Perun Machine. Update contains FEMM simulations, STEPP files and a rework of the stator and rotor parts. The **[APM.pdf](APM.pdf)** is reworked and updated aswell. This will be under release: v4.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v4.0.0) Happy holliday's everyone!!
 3. (25-12-26) Have been buisy with the APM. A big update is incoming and perhaps even before new years. Merry christmass and happy holliday's everyone!!
 4. (23-12-26) Put in some pictures in the readme to help with oversight. Also did some cleanup and fixed some mistakes in the repository.
@@ -413,13 +413,14 @@ a short overvieuw of all of the releases so far.
 <details>
   <summary>versions</summary>
   
-1. v4.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v4.0.0)
-2. v3.7.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.7.0)
-3. v3.5.0 ''deleted''
-4. v3.0.0 ''deleted''
-5. v2.2.0 ''deleted''
-6. v2.1.0 ''deleted''
-7. v2.0.0 ''deleted''
-8. v1.0.0 ''deleted''
+1. v4.0.1 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v4.0.1)
+2. v4.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v4.0.0)
+3. v3.7.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v3.7.0)
+4. v3.5.0 ''deleted''
+5. v3.0.0 ''deleted''
+6. v2.2.0 ''deleted''
+7. v2.1.0 ''deleted''
+8. v2.0.0 ''deleted''
+9. v1.0.0 ''deleted''
 
 </details>
