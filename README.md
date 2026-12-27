@@ -300,7 +300,7 @@ Appendix: Description
 
 Further documents supporting this repository and it's projects
 
-1. **[MANIFESTo.md](MANIFESTO.md)**
+1. **[MANIFESTO.md](MANIFESTO.md)**
 2. **[LICENSE_AGPL.txt](LICENSE_AGPL.txt)**
 3. **[LICENSE_OHLS.txt](LICENSE_OHLS.txt)**
 4. **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**
