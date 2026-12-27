@@ -69,3 +69,5 @@ On the note of attitude and monetary motivation.
 <details>
   <summary>Expand</summary>
   (https://www.youtube.com/watch?v=Eo9pU1q8sy8&list=RDEo9pU1q8sy8&start_radio=1)
+
+  
