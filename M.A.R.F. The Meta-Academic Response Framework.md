@@ -62,3 +62,10 @@ In responce to critisism about the M.A.R.F.
 <details>
   <summary>Expand</summary>
 (https://www.youtube.com/watch?v=JHC9xXcqA7E)
+
+On the note of attitude and monetary motivation.
+=======================================================================
+
+<details>
+  <summary>Expand</summary>
+  (https://www.youtube.com/watch?v=Eo9pU1q8sy8&list=RDEo9pU1q8sy8&start_radio=1)
