@@ -55,26 +55,26 @@ Dear reader..<br>
 - Speak good think good and act good.
 - Be the pride of humanity, a beacon and an good example to others
 
-Benedicat te omnipotens Deus, Pater, et Filius, et Spiritus Sanctus.
-(May almighty God bless you, the Father, and the Son, and the Holy Spirit.)
+Benedicat te omnipotens Deus, Pater, et Filius, et Spiritus Sanctus.<br>
+(May almighty God bless you, the Father, and the Son, and the Holy Spirit.)<br>
 
-Yazdan panah bad! Dadar Ahura Mazda rayomand khorehmand ba tō bad.
-(May the Divine be your protector! May the radiant and glorious Creator Ahura Mazda be with you.)
+Yazdan panah bad! Dadar Ahura Mazda rayomand khorehmand ba tō bad.<br>
+(May the Divine be your protector! May the radiant and glorious Creator Ahura Mazda be with you.)<br>
 
-Iuppiter Optimus Maximus te servet, tibique dies faustos ac felices det.
-(May Jupiter, the Best and Greatest, protect you, and grant you auspicious and happy days.)
+Iuppiter Optimus Maximus te servet, tibique dies faustos ac felices det.<br>
+(May Jupiter, the Best and Greatest, protect you, and grant you auspicious and happy days.)<br>
 
-Ζεῦ πάτερ, εὖ δίδου καὶ ἡμέρας ἀγαθάς.
-(Father Zeus, grant prosperity and good days.)
+Ζεῦ πάτερ, εὖ δίδου καὶ ἡμέρας ἀγαθάς.<br>
+(Father Zeus, grant prosperity and good days.)<br>
 
-Heill sé þér, ok veri Allföðr með þér; gefi hann þér góða daga ok gæfu.
-(Hail to you, and may the Allfather be with you; may he grant you good days and good fortune.)
+Heill sé þér, ok veri Allföðr með þér; gefi hann þér góða daga ok gæfu.<br>
+(Hail to you, and may the Allfather be with you; may he grant you good days and good fortune.)<br>
 
-Madhu naktaṃ utoṣaso madhumat pārthivaṃ rajaḥ, madhu dyaur astu naḥ pitā.
-(Sweet be the night and sweet the dawns, sweet the terrestrial atmosphere; sweet be our Father Heaven to us.)
+Madhu naktaṃ utoṣaso madhumat pārthivaṃ rajaḥ, madhu dyaur astu naḥ pitā.<br>
+(Sweet be the night and sweet the dawns, sweet the terrestrial atmosphere; sweet be our Father Heaven to us.)<br>
 
-"Bhavatu sabba-maṅgalaṃ, rakkhantu sabba-devatā; sabba-buddhānubhāvena sadā sotthī bhavantu te.
-(May you be blessed in every way, may all protective beings guard you well; and by the power of all the Buddhas, may you be safe and well forevermore.)
+"Bhavatu sabba-maṅgalaṃ, rakkhantu sabba-devatā; sabba-buddhānubhāvena sadā sotthī bhavantu te.<br>
+(May you be blessed in every way, may all protective beings guard you well; and by the power of all the Buddhas, may you be safe and well forevermore.)<br>
 
 धन्यवादाः साधो एकरस, सद्गतिप्राप्तिरस्तु।<br>
 PEACE!!!                                         PEACE!!!                                         PEACE!!!
