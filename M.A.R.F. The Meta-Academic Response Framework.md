@@ -8,7 +8,7 @@ Every link has its deep meaning. This is a response, test, filter, and explanati
 
 Qui habet aures audiendi, audiat.!
 
-In responce to a lack of peer revieuws
+In response to a lack of peer reviews
 =======================================================================
 
 <details>
@@ -16,7 +16,7 @@ In responce to a lack of peer revieuws
 (https://www.youtube.com/watch?v=ZZ5LpwO-An4)
 </details>
 
-In responce to a lack of sources.
+In response to a lack of sources.
 =======================================================================
 
 <details>
@@ -24,7 +24,7 @@ In responce to a lack of sources.
 (https://www.youtube.com/watch?v=k1BneeJTDcU)
 </details>
 
-In responce to a lack of respect for religion.
+In response to a lack of respect for religion.
 =======================================================================
 
 <details>
@@ -32,7 +32,7 @@ In responce to a lack of respect for religion.
 (https://www.youtube.com/watch?v=Zxc20saM8DA)
 </details>
 
-In responce to numerology and cherry-picking.
+In response to numerology and cherry-picking.
 =======================================================================
 
 <details>
@@ -56,7 +56,7 @@ Lack of empirical measurement data.
 (https://www.youtube.com/watch?v=2vlJbwKiH68)
 </details>
 
-In responce to critisism about the M.A.R.F.
+In response to critisism about the M.A.R.F.
 =======================================================================
 
 <details>
