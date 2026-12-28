@@ -126,7 +126,7 @@ Wu Xing Setun System (WXSS). An exploration that looks at whether the physical s
 Part 3 APM: Description 
 =======================================================================
 
-Asteriun Perun Machine (APM). Re-engineering a scientifically flawed 2015 variable reluctance project into a 12-pole Switched Reluctance Machine scaled to exact π/6 fractions and strict ISO-H7 manufacturing tolerances.
+Asterion Perun Machine (APM). Re-engineering a scientifically flawed 2015 variable reluctance project into a 12-pole Switched Reluctance Machine scaled to exact π/6 fractions and strict ISO-H7 manufacturing tolerances.
 
 **[APM.pdf](APM.pdf)**
 <details>
@@ -346,7 +346,7 @@ Notes from the author that document changes and additions.
 
 1. (28-12-26) Fixed some minor spellingsmistakes in the **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**, also added a referal to FEMM in the appendix ''**[Finite Element Method Magnetics referral](https://www.femm.info/doku/doku.php?id=start)**''
 2. (27-12-26) Added a small description to the **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**. Also renamed point 7 to be more direct and added point 8 'On the note of attitude and monetary motivation.' Also renamed and reworked the authors note into **[MANIFESTO.md](MANIFESTO.md)**. Released v4.0.1 patch (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v4.0.1)
-3. (26-12-26) The christmass update is here with the new Asteriun Perun Machine. Update contains FEMM simulations, STEPP files and a rework of the stator and rotor parts. The **[APM.pdf](APM.pdf)** is reworked and updated aswell. This will be under release: v4.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v4.0.0) Happy holliday's everyone!!
+3. (26-12-26) The christmass update is here with the new Asterion Perun Machine. Update contains FEMM simulations, STEPP files and a rework of the stator and rotor parts. The **[APM.pdf](APM.pdf)** is reworked and updated aswell. This will be under release: v4.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v4.0.0) Happy holliday's everyone!!
 4. (25-12-26) Have been buisy with the APM. A big update is incoming and perhaps even before new years. Merry christmass and happy holliday's everyone!!
 5. (23-12-26) Put in some pictures in the readme to help with oversight. Also did some cleanup and fixed some mistakes in the repository.
 6. (20-12-26) Yesterday i uploaded the new **[Report.pdf](Report.pdf)**, apologies for taking long with the updates, irl delay's.
