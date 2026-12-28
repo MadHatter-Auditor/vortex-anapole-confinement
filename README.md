@@ -305,6 +305,7 @@ Further documents supporting this repository and it's projects
 3. **[LICENSE_OHLS.txt](LICENSE_OHLS.txt)**
 4. **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**
 5. **[the secret life of plants referral](https://archive.org/details/secretlifeofplan00tomp/page/n3/mode/2up)**
+6. **[Finite Element Method Magnetics referral](https://www.femm.info/doku/doku.php?id=start)**
 <details>
 <summary>Appendix: Contents</summary>
 
@@ -343,7 +344,7 @@ Notes from the author that document changes and additions.
   <summary>Authors notes: Content</summary>
 
 
-1. (28-12-26) Fixed some minor spellingsmistakes in the **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**.
+1. (28-12-26) Fixed some minor spellingsmistakes in the **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**, also added a referal to FEMM in the appendix ''**[Finite Element Method Magnetics referral](https://www.femm.info/doku/doku.php?id=start)**''
 2. (27-12-26) Added a small description to the **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**. Also renamed point 7 to be more direct and added point 8 'On the note of attitude and monetary motivation.' Also renamed and reworked the authors note into **[MANIFESTO.md](MANIFESTO.md)**. Released v4.0.1 patch (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v4.0.1)
 3. (26-12-26) The christmass update is here with the new Asteriun Perun Machine. Update contains FEMM simulations, STEPP files and a rework of the stator and rotor parts. The **[APM.pdf](APM.pdf)** is reworked and updated aswell. This will be under release: v4.0.0 (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/releases/tag/v4.0.0) Happy holliday's everyone!!
 4. (25-12-26) Have been buisy with the APM. A big update is incoming and perhaps even before new years. Merry christmass and happy holliday's everyone!!
