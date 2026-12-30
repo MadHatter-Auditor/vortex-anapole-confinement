@@ -1,4 +1,4 @@
-Intro
+Project V.A.C. (Vortex-Anapole-Confinement) Intro
 =======================================================================
 
 Read the PDF file called **[VAC](VAC.pdf)** for elaboration on the different parts that this readme does not provide. that is the roadmap to this repository. The readme is more of the quick search where the document brings much more info.<br>
