@@ -306,6 +306,7 @@ Further documents supporting this repository and it's projects
 4. **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**
 5. **[the secret life of plants referral](https://archive.org/details/secretlifeofplan00tomp/page/n3/mode/2up)**
 6. **[Finite Element Method Magnetics referral](https://www.femm.info/doku/doku.php?id=start)**
+7. **[VAC.pdf](VAC.pdf)**
 <details>
 <summary>Appendix: Contents</summary>
 
