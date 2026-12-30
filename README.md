@@ -1,7 +1,7 @@
 Intro
 =======================================================================
 
-Read the PDF file called **[VAC.pdf](VAC.pdf)** for elaboration on the different parts that this readme does not provide. that is the roadmap to this repository. The readme is more of the quick search where the document brings much more info.<br>
+Read the PDF file called **[VAC](VAC.pdf)** for elaboration on the different parts that this readme does not provide. that is the roadmap to this repository. The readme is more of the quick search where the document brings much more info.<br>
 
 The **[M.A.R.F.](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)** is set up as a referal to elaborate on some technical points.
 I set up the discussions so feel free to use it (https://github.com/MadHatter-Auditor/vortex-anapole-confinement/discussions)
