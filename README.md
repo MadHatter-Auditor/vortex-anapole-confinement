@@ -345,7 +345,7 @@ Notes from the author that document changes and additions.
   <summary>Authors notes: Content</summary>
 
 
-1. (31-12-26) Permanent Zenodo / CERN backup & DOI archive (V4.0.1): doi.org (direct record: https://zenodo.org/records/25820644
+1. (31-12-26) Permanent Zenodo / CERN backup & DOI archive (V4.0.1): [doi.org](https://doi.org) (direct record: (https://zenodo.org/records/25820644)
 2. (30-12-26) Made document **[VAC.pdf](VAC.pdf)**. This document is the roadmap to the repository. It covers the parts where the readme falls short.
 3. (29-12-26) After doing some further tests i reworked the; **[APM.pdf](APM.pdf)**, **[APM_0_degrees.FEM](Part%203%20APM/APM/FEMM%20files/APM_0_degrees.FEM)**, **[APM_7.5_degrees.FEM](Part%203%20APM/APM/FEMM%20files/APM_7.5_degrees.FEM)**, **[APM_15_degrees_(0_degrees_rotorB).FEM](Part%203%20APM/APM/FEMM%20files/APM_15_degrees_(0_degrees_rotorB).FEM)**,**[TEST1.png](Part%203%20APM/APM/FEMM%20files/TEST1.png)**, **[TEST2.png](Part%203%20APM/APM/FEMM%20files/TEST2.png)** and **[TEST3.png](Part%203%20APM/APM/FEMM%20files/TEST3.png)**. The **[APM](APM.pdf)** has a new chapter and some extra elaboration and pointers. Also the latest **[Report](Report.pdf)** is out. Added a note in **[APM.pdf](APM.pdf)** about the idea of double stacking to resolve dead points.
 4. (28-12-26) Fixed some minor spellingsmistakes in the **[M.A.R.F. The Meta-Academic Response Framework.md](M.A.R.F.%20The%20Meta-Academic%20Response%20Framework.md)**, and in Asterion (Asteriun is wrong and in latin it would be Asterium, Greek is Asterion..) also added a referal to FEMM in the appendix ''**[Finite Element Method Magnetics referral](https://www.femm.info/doku/doku.php?id=start)**''
